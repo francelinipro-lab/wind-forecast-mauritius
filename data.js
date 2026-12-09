@@ -433,13 +433,23 @@ function mmsTides(mms) {
   return all.sort((a, b) => (a.demain - b.demain) || a.time.localeCompare(b.time));
 }
 
-/* Phrase courte "Attention aujourd'hui : …" */
+/* Bulletin de l'après-midi (≈16h) du jour même = prévisions pour demain */
+function mmsForTomorrow(mms) {
+  if (!mms || !mms.emis || !mms.emis.heure) return false;
+  const h = parseInt(mms.emis.heure, 10);
+  const day = ((mms.emis.date || '').match(/\b(\d{1,2})\b/) || [])[1];
+  return h >= 12 && day && +day === +nowMU().slice(8, 10);
+}
+
+/* Phrase courte "Attention aujourd'hui : …" (ou "demain" pour le bulletin du soir) */
 function mmsHeadline(mms) {
-  const a = mms.alertes || [];
-  if (!a.length) return T('Pas d\'alerte de Météo Maurice aujourd\'hui.', 'No warning from Mauritius Meteorological Services today.');
+  const a = mms.alertes || [], tmrw = mmsForTomorrow(mms);
+  if (!a.length) return tmrw ? T('Pas d\'alerte de Météo Maurice pour demain.', 'No warning from Mauritius Meteorological Services for tomorrow.')
+                             : T('Pas d\'alerte de Météo Maurice aujourd\'hui.', 'No warning from Mauritius Meteorological Services today.');
   const top = a.filter(x => x.niveau !== 'info').map(x => x.titre.toLowerCase());
   const lvl = MMS_LEVEL[a[0].niveau].label;
-  return top.length ? `${lvl} ${T("aujourd'hui :", 'today:')} ${top.join(', ')}.` : a.map(x => x.titre).join(' · ');
+  const when = tmrw ? T('demain :', 'tomorrow:') : T("aujourd'hui :", 'today:');
+  return top.length ? `${lvl} ${when} ${top.join(', ')}.` : a.map(x => x.titre).join(' · ');
 }
 
 /* Bandeau complet. opts.dark pour la maquette sombre, opts.compact pour mobile */
@@ -491,7 +501,7 @@ function mmsBanner(mms, opts = {}) {
       <div class="mms-emoji" title="${mms.ciel ? mms.ciel.label : ''}">${mms.ciel ? mms.ciel.emoji : '🌡️'}</div>
       <div style="flex:1;min-width:0">
         <div class="mms-h">${a.length && a[0].niveau !== 'info' ? '⚠️ ' : ''}${mmsHeadline(mms)}</div>
-        <div class="mms-sub">${mms.ciel ? mms.ciel.label + ' · ' : ''}${T('Bulletin Météo Maurice de', 'Mauritius Met Services bulletin issued at')} ${hTime(mms.emis.heure)}${mms.recupere_le ? T(' · vérifié à ', ' · checked at ') + hhmm(new Date(mms.recupere_le).getTime()) : ''}${mms.a_jour === false ? T(' · ⚠️ bulletin pas encore mis à jour aujourd\'hui', ' · ⚠️ bulletin not yet updated today') : ''}${mms.erreur ? T(' · dernière lecture échouée', ' · last check failed') : ''}</div>
+        <div class="mms-sub">${mmsForTomorrow(mms) ? '<b>' + T('📅 Prévisions pour demain', '📅 Forecast for tomorrow') + '</b> · ' : ''}${mms.ciel ? mms.ciel.label + ' · ' : ''}${T('Bulletin Météo Maurice de', 'Mauritius Met Services bulletin issued at')} ${hTime(mms.emis.heure)}${mms.recupere_le ? T(' · vérifié à ', ' · checked at ') + hhmm(new Date(mms.recupere_le).getTime()) : ''}${mms.a_jour === false ? T(' · ⚠️ bulletin pas encore mis à jour aujourd\'hui', ' · ⚠️ bulletin not yet updated today') : ''}${mms.erreur ? T(' · dernière lecture échouée', ' · last check failed') : ''}</div>
       </div>
     </div>
     ${chips ? `<div class="mms-chips">${chips}</div>` : ''}

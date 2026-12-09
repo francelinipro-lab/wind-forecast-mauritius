@@ -1,7 +1,7 @@
 #!/bin/bash
 # Lit le bulletin Météo Maurice depuis ce Mac (Météo Maurice refuse les serveurs de GitHub)
 # puis publie mms.json sur le site en ligne s'il a changé.
-# Lancé par launchd à 05h00 et 11h30 (et au réveil du Mac si une heure a été manquée).
+# Lancé par launchd à 05h00 (bulletin du jour) et 17h00 (bulletin de 16h = prévisions du lendemain) (et au réveil du Mac si une heure a été manquée).
 set -u
 cd "$(dirname "$0")/.." || exit 1
 export PATH="/usr/bin:/bin:/usr/sbin:/sbin:$HOME/.local/bin"

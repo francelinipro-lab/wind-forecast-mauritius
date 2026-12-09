@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ff7a59">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Wind Mauritius">
+<title>Wind Forecast Mauritius</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1d1b2e;--muted:#8a87a0;--bg:#fff7f2;--card:#fff;--coral:#ff7a59;--sun:#ffb547;--sea:#2bb5c9;--line:#f0ebe6}
+  *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+  body{font-family:'Outfit',system-ui,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh}
+  .shell{display:flex;min-height:100vh}
+  /* ---------- Barre latérale (ordinateur) ---------- */
+  .side{display:none}
+  .main{flex:1;min-width:0;max-width:560px;margin:0 auto;padding-bottom:96px}
+  .top{padding:22px 22px 0}
+  .brandline{display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .app-name{font-size:13px;font-weight:700;color:var(--coral);letter-spacing:.02em}
+  .title{font-size:26px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+  .spots{display:flex;gap:8px;overflow-x:auto;padding:16px 22px 4px;scrollbar-width:none}
+  .spots::-webkit-scrollbar{display:none}
+  .spots button{flex-shrink:0;border:0;background:#fff;font:inherit;font-weight:600;padding:10px 16px;border-radius:99px;color:var(--ink);box-shadow:0 2px 8px -4px rgba(0,0,0,.15);cursor:pointer}
+  .spots button.on{background:var(--ink);color:#fff}
+  .pad{padding:14px 18px 0}
+  .hero{border-radius:32px;padding:24px;color:#fff;position:relative;overflow:hidden;min-height:300px}
+  .hero .waves{position:absolute;left:0;right:0;bottom:0;opacity:.25}
+  .hero .kn{font-size:96px;font-weight:800;line-height:.9;letter-spacing:-.05em}
+  .hero .unit{font-size:18px;font-weight:600;opacity:.9}
+  .verdict{display:inline-block;background:rgba(255,255,255,.22);backdrop-filter:blur(6px);padding:6px 14px;border-radius:99px;font-weight:700;font-size:14px;margin-top:8px}
+  .dir{position:absolute;right:22px;top:24px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center}
+  .dir .t{position:absolute;bottom:-26px;width:100%;text-align:center;font-weight:800;font-size:15px}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px;position:relative}
+  .facts div{background:rgba(255,255,255,.18);border-radius:16px;padding:10px}
+  .facts small{display:block;font-size:11px;opacity:.85}
+  .facts b{font-size:16px}
+  section{padding:22px 18px 0}
+  h2{font-size:17px;font-weight:700;margin:0 4px 12px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+  h2 small{font-size:12px;color:var(--muted);font-weight:500}
+  .card{background:var(--card);border-radius:24px;padding:16px;box-shadow:0 8px 24px -16px rgba(29,27,46,.25)}
+  .hours{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+  .hours::-webkit-scrollbar{display:none}
+  .h{flex-shrink:0;width:58px;text-align:center;padding:12px 0;border-radius:18px;background:var(--bg)}
+  .h.now{background:var(--ink);color:#fff}
+  .h .t{font-size:12px;opacity:.7}.h .v{font-size:20px;font-weight:800;margin:4px 0}.h .g{font-size:11px;opacity:.6}
+  .h .b{height:4px;border-radius:2px;margin:8px 12px 0}
+  .tides{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .tides div{border-radius:18px;padding:12px 14px}
+  .tides small{font-size:12px;font-weight:600;opacity:.75}
+  .tides b{display:block;font-size:22px;font-weight:800}
+  .wk{display:flex;align-items:center;gap:12px;padding:12px 4px;border-bottom:1px solid #f3eee9}
+  .wk:last-child{border:0}
+  .wk .d{width:44px;font-weight:700}.wk .e{font-size:22px}
+  .wk .track{flex:1;height:10px;background:#f3eee9;border-radius:5px;position:relative;overflow:hidden}
+  .wk .fill{position:absolute;top:0;bottom:0;border-radius:5px}
+  .wk .n{width:68px;text-align:right;font-weight:800}
+  .wk .n small{display:block;font-size:11px;color:var(--muted);font-weight:500}
+  .alert{display:flex;align-items:center;gap:12px;border-radius:20px;padding:14px 16px}
+  .tabbar{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);padding:10px 0 calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line);z-index:5}
+  .tabbar button{border:0;background:none;font:inherit;font-size:11px;font-weight:600;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer}
+  .tabbar button span{font-size:22px;filter:grayscale(1);opacity:.6}
+  .tabbar button.on{color:var(--coral)}.tabbar button.on span{filter:none;opacity:1}
+  iframe{width:100%;border:0;border-radius:20px;background:#f3eee9}
+  .muted{color:var(--muted);font-size:13px}
+  a.btn{display:block;text-align:center;padding:14px;border-radius:16px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;margin-top:10px}
+  .foot{margin:28px 18px 0;padding:16px 4px 4px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+  .lang-toggle{color:var(--ink)}
+  .desk{display:none}
+  .loading{padding:140px 30px;text-align:center;color:var(--muted)}
+  #app{animation:up .35s}
+  @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1}}
+
+  /* ---------- Version ordinateur ---------- */
+  @media(min-width:1000px){
+    .side{display:flex;flex-direction:column;gap:22px;width:270px;flex-shrink:0;position:sticky;top:0;height:100vh;padding:28px 20px;background:#fff;border-right:1px solid var(--line)}
+    .side .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;line-height:1.15}
+    .side .logo i{font-style:normal;width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--sun),var(--coral));display:grid;place-items:center;font-size:20px;flex-shrink:0}
+    .side h3{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+    .side .sp{display:flex;justify-content:space-between;align-items:center;width:100%;border:0;background:var(--bg);font:inherit;padding:12px 14px;border-radius:16px;margin-bottom:6px;cursor:pointer;color:var(--ink);text-align:left}
+    .side .sp b{font-size:18px}.side .sp small{display:block;font-size:11px;color:var(--muted)}
+    .side .sp.on{background:var(--ink);color:#fff}.side .sp.on small{color:#ffffffaa}
+    .side .nv{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;font:inherit;font-weight:600;font-size:15px;padding:11px 12px;border-radius:14px;cursor:pointer;color:var(--muted);text-align:left}
+    .side .nv.on{background:#fff1e8;color:var(--coral)}
+    .side .clock{margin-top:auto;background:var(--bg);justify-content:center}
+    .main{max-width:1240px;padding:8px 24px 40px}
+    .tabbar,.spots,.main .mob,.app-name{display:none}
+    .desk{display:block}
+    .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 22px;align-items:start}
+    .cols > div > section:first-child,.cols > div > .pad:first-child{padding-top:14px}
+    .hero{min-height:340px}
+    .hero .kn{font-size:120px}
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+  <aside class="side" id="side"></aside>
+  <div class="main" id="main">
+    <div class="top">
+      <div class="brandline"><div class="app-name" id="appname">🌬️ Wind Forecast Mauritius</div>
+        <span class="clock mob" style="background:#fff;box-shadow:0 2px 8px -4px rgba(0,0,0,.15)">🇲🇺 <span class="clock-mu">--:--</span></span></div>
+      <div class="title" id="ttl"></div>
+    </div>
+    <div class="spots" id="spots"></div>
+    <div id="app"><div class="loading" id="loading"></div></div>
+    <footer class="foot"><div id="foot"></div><div id="lang"></div></footer>
+  </div>
+</div>
+<nav class="tabbar" id="tabbar"></nav>
+<script src="data.js"></script>
+<script>
+let MMS, DATA, CYC, spot = 'anse', view = 'home';
+const S = () => DATA.find(x => x.id === spot);
+const VIEWS = [['home', '🏝️', T("Aujourd'hui", 'Today')], ['week', '📅', T('Semaine', 'Week')], ['map', '🧭', T('Carte', 'Map')], ['sea', '🌊', T('Marée', 'Tides')]];
+const TITLES = { home: T('Le vent du jour', "Today's wind"), week: T('La semaine', 'The week'), map: T('Carte du vent', 'Wind map'), sea: T('Marées & cyclones', 'Tides & cyclones') };
+document.getElementById('loading').innerHTML = '🌬️<br>' + T('On lit le vent…', 'Reading the wind…');
+document.getElementById('lang').innerHTML = viewSwitch('site') + langToggle();
+document.getElementById('tabbar').innerHTML = VIEWS.map(([k, ic, l]) => `<button data-v="${k}" class="${k === view ? 'on' : ''}"><span>${ic}</span>${l}</button>`).join('');
+
+function heroGradient(kn) {
+  if (kn < 11) return 'linear-gradient(160deg,#9aa4bf,#6b7593)';
+  if (kn < 15) return 'linear-gradient(160deg,#4fc3e8,#2b8fd1)';
+  if (kn < 26) return 'linear-gradient(160deg,#ffb547,#ff7a59 60%,#f2547d)';
+  if (kn < 32) return 'linear-gradient(160deg,#ff8a3d,#e8453c)';
+  return 'linear-gradient(160deg,#e8453c,#8b1e5a)';
+}
+function verdict(kn) {
+  if (kn < 11) return T("Pas assez de vent pour l'instant", 'Not enough wind yet');
+  if (kn < 15) return T('Ça se lève, grande aile', 'Picking up, big kite');
+  if (kn < 20) return T('Bonnes conditions 🤙', 'Good conditions 🤙');
+  if (kn < 26) return T('Conditions top, on y va !', "Epic conditions, let's go!");
+  if (kn < 32) return T('Ça souffle fort, petite aile', 'Blowing hard, small kite');
+  return T('Trop fort pour les cours', 'Too strong for lessons');
+}
+
+function sidebar() {
+  const M = mmsLocal(MMS);
+  return `<div class="logo"><i>🌬️</i><div>Wind Forecast<br>Mauritius</div></div>
+    <div><h3>Spots</h3>${DATA.map(x => { const r = rate(x.current.kn); return `<button class="sp ${x.id === spot ? 'on' : ''}" data-spot="${x.id}">
+      <span>${x.name}<small>${x.zone} · ${x.current.source === 'live' ? '● live' : T('prévision', 'forecast')}</small></span>
+      <b style="color:${x.id === spot ? '#fff' : r.color}">${Math.round(x.current.kn)}<small style="display:inline;font-size:11px"> ${KN}</small></b></button>`; }).join('')}</div>
+    <div><h3>Menu</h3>${VIEWS.map(([k, ic, l]) => `<button class="nv ${k === view ? 'on' : ''}" data-v="${k}">${ic} ${l}</button>`).join('')}</div>
+    ${M && M.ciel ? `<div class="muted" style="font-size:14px">${M.ciel.emoji} ${M.ciel.label}</div>` : ''}
+    <span class="clock">🇲🇺 ${T('Maurice', 'Mauritius')} <span class="clock-mu">--:--:--</span></span>`;
+}
+
+function heroBlock() {
+  const s = S(), c = s.current;
+  return `<div class="pad"><div class="hero" style="background:${heroGradient(c.kn)}">
+    <div class="unit">${s.name} · ${T('maintenant', 'now')}</div>
+    <div class="kn">${Math.round(c.kn)}</div>
+    <div class="unit">${T('nœuds', 'knots')} · ${T('rafales', 'gusts')} ${Math.round(c.gust)}</div>
+    <div class="verdict">${verdict(c.kn)}</div>
+    <div style="margin-top:8px;color:#fff">${stampCurrent(c)}</div>
+    <div class="dir">${arrowSVG(c.dir, 64, '#fff')}<div class="t">${dirLabel(c.dir)} · ${Math.round(c.dir)}°</div></div>
+    <div class="facts">
+      <div><small>Direction</small><b style="font-size:13px">${dirLong(c.dir)}</b></div>
+      <div><small>${T('Aile', 'Kite')}</small><b>${kiteSize(c.kn)}</b></div>
+      <div><small>${T('Météo', 'Weather')}</small><b>${wx(c.code)[1]} ${Math.round(c.temp)}°</b></div>
+    </div>
+    <svg class="waves" viewBox="0 0 400 60" preserveAspectRatio="none" height="60" width="100%"><path d="M0 30 Q50 10 100 30 T200 30 T300 30 T400 30 V60 H0Z" fill="#fff"/></svg>
+  </div></div>`;
+}
+
+function hoursBlock() {
+  const s = S(), d = s.days[0], now = nowMU();
+  const hrs = d.hours.filter(h => +h.time.slice(11, 13) >= 6 && +h.time.slice(11, 13) <= 19);
+  return `<section><h2>${T('Heure par heure', 'Hour by hour')} ${stampFetch(s.fetchedAt)}</h2>
+    <div class="card"><div class="hours">${hrs.map(h => `
+      <div class="h ${h.time.startsWith(now) ? 'now' : ''}">
+        <div class="t">${h.time.slice(11, 13)}h</div>
+        <div style="color:${h.time.startsWith(now) ? '#fff' : windColor(h.kn)}">${arrowSVG(h.dir, 16)}</div>
+        <div class="v">${Math.round(h.kn)}</div><div class="g">${Math.round(h.gust)}</div>
+        <div class="b" style="background:${windColor(h.kn)}"></div></div>`).join('')}</div></div></section>`;
+}
+
+function tideBlock(s, compact) {
+  const d = s.days[0];
+  const hi = s.nextTides.find(t => t.type === 'high'), lo = s.nextTides.find(t => t.type === 'low');
+  const list = compact ? s.nextTides.slice(0, 4) : [hi, lo].filter(Boolean);
+  return `<div class="card">
+    ${tideCurveSVG(d, { h: compact ? 80 : 90, stroke: '#2bb5c9', fill: 'rgba(43,181,201,.15)', text: '#1d1b2e' })}
+    <div class="tides">${list.map(t => `<div style="background:${t.type === 'high' ? '#e6f7fa' : '#fff1e8'}"><small>${t.type === 'high' ? T('▲ Marée haute', '▲ High tide') : T('▼ Marée basse', '▼ Low tide')}${t.time.slice(0, 10) !== nowMU().slice(0, 10) ? T(' · demain', ' · tomorrow') : ''}</small><b>${fmtTime(t.time)}</b><span class="muted">${t.h.toFixed(2)} m</span></div>`).join('')}</div>
+  </div>`;
+}
+
+function weekRows(days) {
+  return days.map(d => `<div class="wk">
+    <div class="d">${dayName(d.date)}<div class="muted" style="font-weight:400">${d.date.slice(8)}</div></div>
+    <div class="e">${wx(d.code)[1]}</div>
+    <div style="width:34px;text-align:center;color:${windColor(d.knAvg)}">${arrowSVG(d.dir, 18)}<div class="muted" style="font-size:10px">${dirLabel(d.dir)}</div></div>
+    <div class="track"><div class="fill" style="left:${Math.min(d.knAvg, 40) / 40 * 60}%;width:${Math.max((d.gustMax - d.knAvg) / 40 * 100, 4)}%;background:${windColor(d.gustMax)}55"></div>
+      <div class="fill" style="left:0;width:${Math.min(d.knAvg, 40) / 40 * 100}%;background:${windColor(d.knAvg)}"></div></div>
+    <div class="n">${Math.round(d.knAvg)} ${KN}<small>${T('raf.', 'gust')} ${Math.round(d.gustMax)}</small></div></div>`).join('');
+}
+
+function cycloneBlock(full) {
+  let html;
+  if (CYC === null) html = `<div class="alert" style="background:#fff4d6"><span style="font-size:26px">⚠️</span><div><b>${T('Info cyclone indisponible', 'Cyclone info unavailable')}</b><div class="muted">${T('Consultez Météo Maurice', 'Check Mauritius Met Services')}</div></div></div>`;
+  else if (!CYC.length) html = `<div class="alert" style="background:#e7f8ec"><span style="font-size:26px">🟢</span><div><b>${T('Pas de cyclone signalé par GDACS', 'No cyclone reported by GDACS')}</b><div class="muted">${T("Sud-ouest de l'océan Indien", 'South-West Indian Ocean')}</div></div></div>`;
+  else html = CYC.map(c => `<div class="alert" style="background:${c.level === 'Red' ? '#ffe1e1' : '#fff0e0'};margin-bottom:8px"><span style="font-size:26px">🌀</span><div><b>${c.name}</b><div class="muted">${c.dist.toLocaleString(LANG)} km ${T('de Maurice', 'from Mauritius')} · ${T('alerte', 'alert')} ${c.level}</div></div></div>`).join('');
+  const M = mmsLocal(MMS);
+  const mc = M && (M.alertes || []).find(x => x.icone === '🌀');
+  if (mc) html = `<div class="alert" style="background:#e0f2fe;margin-bottom:8px"><span style="font-size:26px">🌀</span><div><b>${mc.titre}</b><div class="muted">${T('Selon Météo Maurice', 'According to Mauritius Met Services')}</div></div></div>` + (CYC && CYC.length ? html : '');
+  const mmsInfo = full && M && M.info ? `<div class="card muted" style="margin-top:10px">📡 ${M.info}</div>` : '';
+  return `<section><h2>${T('Cyclones', 'Cyclones')}</h2>${html}${mmsInfo}${full ? `<a class="btn" href="${LINKS.mmsCyclone}" target="_blank">${T('Bulletin officiel Météo Maurice', 'Official Mauritius Met bulletin')} ↗</a>` : ''}</section>`;
+}
+
+const mapBlock = () => `<section><h2>${T("Le vent sur l'île", 'Wind across the island')} ${stampFetch(Date.now(), T('Données', 'Data'))}</h2>
+  <div class="card">${mapSVG(DATA, { selected: spot, land: '#ffe3d3', stroke: '#ffc4a6', reef: '#9fe3e8', sea: '#eef9fb' })}</div></section>`;
+
+function home() {
+  const s = S();
+  return `<div class="cols">
+    <div>
+      ${MMS ? `<div class="pad">${mmsBanner(MMS, { compact: true })}</div>` : ''}
+      ${heroBlock()}
+      <div class="desk">${mapBlock()}</div>
+    </div>
+    <div>
+      ${hoursBlock()}
+      <section><h2>${T('Marée', 'Tide')} <small>${T('estimation modèle · officiel dans le bandeau', 'model estimate · official in banner')}</small></h2>${tideBlock(s)}</section>
+      <section><h2>${T('Les 6 prochains jours', 'Next 6 days')}</h2><div class="card">${weekRows(s.days.slice(1))}</div></section>
+      ${cycloneBlock(false)}
+    </div></div>`;
+}
+
+function week() {
+  const s = S();
+  return `<div class="cols"><div>
+    <section><h2>${T('7 jours', '7 days')} · ${s.name} ${stampFetch(s.fetchedAt)}</h2>
+    <div class="card">${weekRows(s.days)}</div></section></div>
+    <div><section><h2>${T('Comparer les spots', 'Compare spots')} <small>${T('moyenne 8h–17h', 'average 8am–5pm')}</small></h2><div class="card">
+      ${DATA.map(x => `<div class="wk"><div class="d" style="width:110px">${x.name}</div>
+        ${x.days.slice(0, 7).map(d => `<div style="flex:1;text-align:center"><div class="muted" style="font-size:10px">${dayName(d.date).slice(0, 2)}</div>
+          <div style="margin:3px auto;width:28px;height:28px;border-radius:8px;background:${windColor(d.knAvg)};color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center">${Math.round(d.knAvg)}</div></div>`).join('')}</div>`).join('')}
+    </div></section>
+    <section><a class="btn" href="${LINKS.windguru}" target="_blank">${T('Voir le détail sur Windguru', 'See details on Windguru')} ↗</a></section></div></div>`;
+}
+
+function map() {
+  return `<div class="cols"><div>${mapBlock()}
+    <section><h2>Windy <small>${T('animation en direct', 'live animation')}</small></h2><iframe src="${embedWindy()}" height="360" loading="lazy"></iframe></section></div>
+    <div><section><h2>Anse la Raie <small>Holfuy · ${T('temps réel', 'real time')}</small></h2><iframe src="${embedHolfuy(1329)}" height="300" loading="lazy"></iframe></section>
+    <section><h2>Le Morne <small>iWind · ${T('temps réel', 'real time')}</small></h2><iframe src="${LINKS.iwindMorne}" height="440" loading="lazy"></iframe></section></div></div>`;
+}
+
+function sea() {
+  const tides = DATA.map(s => `<section><h2>${s.name} <small>${T('houle', 'swell')} ${s.current.wave?.toFixed(1) ?? '—'} m</small></h2>${tideBlock(s, true)}</section>`).join('');
+  return `<div class="cols"><div>${MMS ? `<div class="pad">${mmsBanner(MMS, { compact: true })}</div>` : ''}${cycloneBlock(true)}</div><div>${tides}</div></div>`;
+}
+
+function render(keep) {
+  const y = window.scrollY;
+  document.getElementById('side').innerHTML = sidebar();
+  document.getElementById('spots').innerHTML = view === 'map' ? '' : DATA.map(x =>
+    `<button data-spot="${x.id}" class="${x.id === spot ? 'on' : ''}">${x.name} · ${Math.round(x.current.kn)} ${KN}</button>`).join('');
+  document.getElementById('ttl').textContent = TITLES[view];
+  document.getElementById('app').innerHTML = { home, week, map, sea }[view]();
+  document.querySelectorAll('[data-spot]').forEach(b => b.onclick = () => { spot = b.dataset.spot; render(); });
+  document.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { view = b.dataset.v; sync(); render(); });
+  document.querySelectorAll('.pin').forEach(p => p.onclick = () => { spot = p.dataset.id; view = 'home'; sync(); render(); });
+  window.scrollTo(0, keep ? y : 0);
+}
+function sync() { document.querySelectorAll('.tabbar button').forEach(b => b.classList.toggle('on', b.dataset.v === view)); }
+
+async function load(keep) {
+  try {
+    [DATA, CYC, MMS] = await Promise.all([loadForecast(), loadCyclones(), loadMMS()]);
+    const M = mmsLocal(MMS);
+    document.getElementById('appname').textContent = '🌬️ Wind Forecast Mauritius' + (M && M.ciel ? ' · ' + M.ciel.emoji : '');
+    document.getElementById('foot').innerHTML = `${T('Actualisation auto toutes les 5 min · dernière à', 'Auto-refresh every 5 min · last at')} ${hhmm(DATA[0].fetchedAt)}<br>Open-Meteo · iWind · Holfuy · ${T('Météo Maurice', 'Mauritius Met Services')} · GDACS`;
+    render(keep);
+  } catch (e) { if (!DATA) document.getElementById('app').innerHTML = `<div class="loading">${T('Connexion impossible', 'Connection failed')} (${e.message})</div>`; }
+}
+load(false);
+autoRefresh(() => load(true));
+</script>
+</body>
+</html>

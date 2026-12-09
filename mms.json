@@ -1,0 +1,197 @@
+{
+  "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
+  "recupere_le": "2026-12-09T08:31+04:00",
+  "emis": {
+    "heure": "04h30",
+    "date": "mercredi 09 décembre 2026",
+    "texte": "Communiqué de la météo pour Maurice émis à 04h30 mercredi 09 décembre 2026."
+  },
+  "bandeaux": [
+    "Heavy Rain Watch bulletin for Mauritius issued at 04h15 on Wednesday 09 December 2026, valid till 20h00."
+  ],
+  "alertes": [
+    {
+      "niveau": "orange",
+      "icone": "🌧️",
+      "titre": "Veille de fortes pluies",
+      "texte": "Une veille de fortes pluies est en vigueur à Maurice et sera valable jusqu'à 20h00."
+    },
+    {
+      "niveau": "orange",
+      "icone": "⛔",
+      "titre": "Sorties en mer déconseillées",
+      "texte": "Les sorties en haute mer de même que dans les lagons de l'ouest et du sud sont déconseillées."
+    },
+    {
+      "niveau": "orange",
+      "icone": "🌊",
+      "titre": "Houle de 3 m",
+      "texte": "Mer forte au-delà des récifs avec des houles du sud-ouest de l'ordre de 3 mètres."
+    },
+    {
+      "niveau": "jaune",
+      "icone": "⛈️",
+      "titre": "Risque d'orages",
+      "texte": "Ces averses pourraient être parfois de forte intensité et accompagnées d'orages."
+    },
+    {
+      "niveau": "info",
+      "icone": "🌀",
+      "titre": "Cyclone Bertrand sous surveillance",
+      "texte": "A 04h00 le cyclone tropical intense \"BERTRAND\" était centré autour du point 7.1 degrés sud en latitude et 80.2 degrés est en longitude, soit à environ 860 km à l’est de Diego Garcia."
+    }
+  ],
+  "ciel": {
+    "emoji": "⛈️",
+    "label": "Orageux"
+  },
+  "situation": [
+    "Une veille de fortes pluies est en vigueur à Maurice et sera valable jusqu'à 20h00.",
+    "Les conditions atmosphériques demeurent chaudes, humides et instables sur notre région."
+  ],
+  "previsions": [
+    "Mi-couvert ce matin, devenant parfois nuageux à l'est, au sud et sur le plateau central avec des averses.",
+    "Dans l'après-midi il y aura des développements nuageux au nord-ouest, au nord et sur le plateau central avec des averses localisées.",
+    "Ces averses pourraient être parfois de forte intensité et accompagnées d'orages.",
+    "Ailleurs le ciel sera mi-couvert en général.",
+    "Des accumulations d'eau sont probables dans certaines régions.",
+    "La visibilité pourrait être réduite due à de fortes averses et au brouillard.",
+    "La température maximale sera entre 27 et 29 degrés Celsius sur le plateau central et entre 31 et 34 degrés Celsius sur les régions côtières.",
+    "Des averses localisées pourraient persister en début de soirée surtout au nord-ouest et au nord.",
+    "Par la suite des nuages venant du sud-est apporteront des averses occasionnelles à l'est, au sud et sur le plateau central.",
+    "La température minimale sera entre 20 et 22 degrés Celsius sur le plateau central et entre 24 et 26 degrés Celsius sur les régions côtières.",
+    "Vent léger et variable tôt ce matin, soufflant du sud-est à environ 15 km/h au cours de la journée.",
+    "Mer forte au-delà des récifs avec des houles du sud-ouest de l'ordre de 3 mètres.",
+    "Les sorties en haute mer de même que dans les lagons de l'ouest et du sud sont déconseillées.",
+    "L'état de la mer dans les lagons de l'ouest et du sud s'améliorera graduellement dans l'après-midi.",
+    "En cas d'averses fortes et orageuses, il est conseillé au public: 1. de rester à l'abri et d'éviter les plaines, les randonnées, les sorties en mer et de ne pas s'abriter sous les arbres.",
+    "2. d'éviter les endroits sujets à des accumulations d'eau.",
+    "3. d'être très prudent sur les routes en raison d'une visibilité réduite due à de fortes averses et au brouillard."
+  ],
+  "vent": {
+    "texte": "Vent léger et variable tôt ce matin, soufflant du sud-est à environ 15 km/h au cours de la journée.",
+    "direction": "SE",
+    "deg": 135,
+    "kmh": 15,
+    "noeuds": 8,
+    "rafales_kmh": null,
+    "rafales_noeuds": null
+  },
+  "mer": [
+    "Mer forte au-delà des récifs avec des houles du sud-ouest de l'ordre de 3 mètres.",
+    "Les sorties en haute mer de même que dans les lagons de l'ouest et du sud sont déconseillées.",
+    "L'état de la mer dans les lagons de l'ouest et du sud s'améliorera graduellement dans l'après-midi."
+  ],
+  "info": "A 04h00 le cyclone tropical intense \"BERTRAND\" était centré autour du point 7.1 degrés sud en latitude et 80.2 degrés est en longitude, soit à environ 860 km à l’est de Diego Garcia. Il se déplace vers l'ouest-sud ouest à environ 10 km/h.",
+  "marees": {
+    "hautes": [
+      {
+        "time": "12h32",
+        "demain": false
+      },
+      {
+        "time": "01h48",
+        "demain": true
+      }
+    ],
+    "basses": [
+      {
+        "time": "06h39",
+        "demain": false
+      },
+      {
+        "time": "19h24",
+        "demain": false
+      }
+    ],
+    "lieu": "Port-Louis (référence Météo Maurice)"
+  },
+  "soleil": {
+    "lever": "05h23",
+    "coucher": "18h41"
+  },
+  "pression_hpa": 1015,
+  "a_jour": true,
+  "en": {
+    "emis": {
+      "heure": "04h30",
+      "date": "Wednesday 09 December 2026",
+      "texte": "Weather news for Mauritius issued at 04h30 on Wednesday 09 December 2026."
+    },
+    "bandeaux": [
+      "Heavy Rain Watch bulletin for Mauritius issued at 04h15 on Wednesday 09 December 2026, valid till 20h00."
+    ],
+    "alertes": [
+      {
+        "niveau": "orange",
+        "icone": "🌧️",
+        "titre": "Heavy rain watch",
+        "texte": "A heavy rain watch is in force in Mauritius and will be valid till 20h00."
+      },
+      {
+        "niveau": "orange",
+        "icone": "⛔",
+        "titre": "Sea ventures not advised",
+        "texte": "Ventures in the open sea as well as in the Western and Southern lagoons are not advised."
+      },
+      {
+        "niveau": "orange",
+        "icone": "🌊",
+        "titre": "3 m swell",
+        "texte": "Sea rough beyond the reefs with Southwesterly swells of the order of 3 metres."
+      },
+      {
+        "niveau": "jaune",
+        "icone": "⛈️",
+        "titre": "Thunderstorm risk",
+        "texte": "These showers may be of heavy intensity at times and accompanied by thunderstorms."
+      },
+      {
+        "niveau": "info",
+        "icone": "🌀",
+        "titre": "Cyclone Bertrand being monitored",
+        "texte": "At 04h00 Intense Tropical Cyclone \"BERTRAND\" was centred around the point 7.1 degrees South in latitude and 80.2 degrees East in longitude, that is at about 860 km to the East of Diego Garcia."
+      }
+    ],
+    "ciel": {
+      "emoji": "⛈️",
+      "label": "Stormy"
+    },
+    "situation": [
+      "A heavy rain watch is in force in Mauritius and will be valid till 20h00.",
+      "The atmospheric conditions remain warm, moist and unstable over our region."
+    ],
+    "previsions": [
+      "Partly cloudy this morning, becoming cloudy at times to the East, South and over the central plateau with showers.",
+      "In the afternoon there will be cloud developments to the Northwest, North and over the central plateau with localised showers.",
+      "These showers may be of heavy intensity at times and accompanied by thunderstorms.",
+      "Elsewhere the sky will be mainly partly cloudy.",
+      "Water accumulation is likely in some places.",
+      "Visibility may be reduced in fog and heavy showers.",
+      "The maximum temperature will be between 27 and 29 degrees Celsius over the central plateau and between 31 and 34 degrees Celsius over the coastal regions.",
+      "Localised showers may persist in the early evening especially to the Northwest and North.",
+      "Afterwards clouds coming from the Southeast will bring occasional showers to the East, South and over the central plateau.",
+      "The minimum temperature will be between 20 and 22 degrees Celsius over the central plateau and between 24 and 26 degrees Celsius over the coastal regions.",
+      "Wind light and variable early this morning. blowing from the Southeast at about 15 km/h during the day.",
+      "Sea rough beyond the reefs with Southwesterly swells of the order of 3 metres.",
+      "Ventures in the open sea as well as in the Western and Southern lagoons are not advised.",
+      "The sea state in the Western and Southern lagoons will gradually improve in the afternoon.",
+      "In case of heavy thundery showers, the public is advised to: 1. remain in safe places and avoid open areas, hiking, sea ventures and sheltering under trees.",
+      "2. avoid places prone to water accumulation.",
+      "3. be very cautious on the roads due to reduced visibility resulting from heavy rains and fog patches."
+    ],
+    "vent": {
+      "texte": "Wind light and variable early this morning. blowing from the Southeast at about 15 km/h during the day.",
+      "direction": "SE",
+      "kmh": 15,
+      "noeuds": 8
+    },
+    "mer": [
+      "Sea rough beyond the reefs with Southwesterly swells of the order of 3 metres.",
+      "Ventures in the open sea as well as in the Western and Southern lagoons are not advised.",
+      "The sea state in the Western and Southern lagoons will gradually improve in the afternoon."
+    ],
+    "info": "At 04h00 Intense Tropical Cyclone \"BERTRAND\" was centred around the point 7.1 degrees South in latitude and 80.2 degrees East in longitude, that is at about 860 km to the East of Diego Garcia. It is moving towards the West-Southwest at about 10 km/h.",
+    "a_jour": true
+  }
+}

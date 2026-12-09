@@ -1,0 +1,39 @@
+# Lit le bulletin de Météo Maurice et met à jour mms.json (alertes, marées, soleil).
+# 05h00 et 11h30 heure de Maurice (UTC+4). GitHub peut décaler l'heure de quelques minutes.
+name: Bulletin Météo Maurice
+
+on:
+  schedule:
+    - cron: "0 1 * * *"    # 05h00 Maurice
+    - cron: "30 7 * * *"   # 11h30 Maurice
+  workflow_dispatch: {}     # bouton "Run workflow" pour lancer à la main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bulletin
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lire le bulletin
+        run: python3 scripts/bulletin_mms.py
+      - name: Publier mms.json s'il a changé
+        run: |
+          if git diff --quiet -- mms.json; then
+            echo "Pas de changement."
+          else
+            git config user.name "bulletin-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add mms.json
+            git commit -m "Bulletin Météo Maurice $(TZ=Indian/Mauritius date '+%d/%m %Hh%M')"
+            git push
+          fi

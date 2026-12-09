@@ -1,0 +1,15 @@
+{
+  "name": "Wind Forecast Mauritius",
+  "short_name": "Wind Mauritius",
+  "description": "Vent en direct, prévisions, marées et alertes Météo Maurice pour Anse la Raie, Le Morne et Poste Lafayette.",
+  "start_url": "./c-appli.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff7f2",
+  "theme_color": "#ff7a59",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wind Forecast Mauritius</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#ff7a59">
+<script>
+/* Un seul lien pour tout le monde :
+   téléphone → version appli, ordinateur → version site (Lagon).
+   ?v=app ou ?v=site force une version et la mémorise. */
+(function () {
+  var q = new URLSearchParams(location.search).get('v');
+  try { if (q === 'app' || q === 'site') localStorage.setItem('wfm-view', q); } catch (e) {}
+  var pref = null; try { pref = localStorage.getItem('wfm-view'); } catch (e) {}
+  var phone = window.matchMedia('(max-width: 900px)').matches || /Android|iPhone|iPod/i.test(navigator.userAgent);
+  var view = pref || (phone ? 'app' : 'site');
+  location.replace(view === 'app' ? 'c-appli.html' : 'a-lagon.html');
+})();
+</script></head>
+<body style="font-family:system-ui;text-align:center;padding:80px 20px;color:#64808c">🌬️ Wind Forecast Mauritius…
+<noscript><p><a href="a-lagon.html">Site</a> · <a href="c-appli.html">App</a></p></noscript></body></html>

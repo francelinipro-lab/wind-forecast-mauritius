@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wind Forecast Mauritius</title>
+<style>body{font-family:system-ui,sans-serif;background:#0f2a36;color:#fff;margin:0;padding:48px 24px;text-align:center}
+h1{font-size:28px;margin:0 0 6px}p{opacity:.7;margin:0 0 32px}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;max-width:900px;margin:0 auto}
+a{display:block;padding:28px 20px;border-radius:20px;text-decoration:none;color:#fff;text-align:left}a b{font-size:20px;display:block;margin-bottom:6px}a span{opacity:.85;font-size:14px}
+footer{margin-top:36px;font-size:12px;opacity:.8}.lang-toggle{color:#fff}</style></head>
+<body><h1>🌬️ Wind Forecast Mauritius</h1><p id="sub"></p>
+<div class="g">
+<a href="a-lagon.html" style="background:linear-gradient(135deg,#0e7490,#14b8a6)"><b>A · Lagon</b><span id="a"></span></a>
+<a href="b-cockpit.html" style="background:linear-gradient(135deg,#0b1a2e,#2563eb)"><b>B · Cockpit</b><span id="b"></span></a>
+<a href="c-appli.html" style="background:linear-gradient(135deg,#ffb547,#ff7a59)"><b>C · Appli</b><span id="c"></span></a>
+</div><footer id="lang"></footer>
+<script src="data.js"></script>
+<script>
+document.getElementById('sub').textContent = T('3 maquettes (archives) · données en direct sur Anse la Raie, Le Morne et Poste Lafayette', '3 mockups · live data for Anse la Raie, Le Morne and Poste Lafayette');
+document.getElementById('a').textContent = T('Clair et aéré, 4 onglets. Ordinateur et téléphone.', 'Light and airy, 4 tabs. Desktop and mobile.');
+document.getElementById('b').textContent = T('Sombre et coloré, un spot à la fois, grille 7 jours.', 'Dark and colourful, one spot at a time, 7-day grid.');
+document.getElementById('c').textContent = T('Appli téléphone + version ordinateur avec menu latéral.', 'Phone app + desktop version with side menu.');
+document.getElementById('lang').innerHTML = langToggle();
+</script></body></html>

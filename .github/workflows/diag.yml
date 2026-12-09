@@ -1,0 +1,13 @@
+name: diag
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          curl -s -m 10 https://ipinfo.io/country || true
+          for u in https://metservice.intnet.mu/ http://metservice.intnet.mu/ https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php; do
+            echo "== $u"; curl -s -m 25 -o /dev/null -w 'code=%{http_code} connect=%{time_connect} total=%{time_total}\n' -A "Mozilla/5.0" "$u" || echo "fail $?"
+          done
+          getent hosts metservice.intnet.mu || true

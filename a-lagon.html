@@ -207,6 +207,10 @@ function viewSpots() {
       <div class="row between"><div class="label">${T('Le Morne en direct', 'Le Morne live')} · iWind</div><a class="muted" href="${LINKS.iwindMorne}" target="_blank">iWind ↗</a></div>
       <iframe src="${LINKS.iwindMorne}" height="320" loading="lazy"></iframe>
     </div>
+    <div class="card">
+      <div class="row between"><div class="label">${T('Poste Lafayette en direct', 'Poste Lafayette live')} · Windguru</div><a class="muted" href="${LINKS.wgPoste}" target="_blank">Windguru ↗</a></div>
+      <iframe src="${embedWindguruStation(15322)}" height="340" loading="lazy"></iframe>
+    </div>
   </div>`;
 }
 
@@ -261,11 +265,12 @@ function viewSea() {
   </div>
   <p class="muted" style="margin-top:12px">${T(`Marée estimée par le modèle Open-Meteo (précision ± 30 min), calculée à ${hhmm(DATA[0].fetchedAt)}. Horaires officiels dans le bandeau Météo Maurice.`, `Tide estimated by the Open-Meteo model (± 30 min), computed at ${hhmm(DATA[0].fetchedAt)}. Official times in the Mauritius Met Services banner.`)}</p>
   <div class="card" style="margin-top:16px"><div class="label">${T('Sources complètes', 'All sources')}</div>
-    <div class="links"><a href="${LINKS.windguru}" target="_blank">Windguru ↗</a><a href="${LINKS.holfuy}" target="_blank">Holfuy 1329 ↗</a><a href="${LINKS.iwindMorne}" target="_blank">iWind Le Morne ↗</a><a href="${LINKS.windy}" target="_blank">Windy ↗</a><a href="${EN ? LINKS.mmsBulletinEn : LINKS.mmsBulletin}" target="_blank">${T('Bulletin Météo Maurice', 'Mauritius Met bulletin')} ↗</a></div></div>`;
+    <div class="links"><a href="${LINKS.windguru}" target="_blank">Windguru ↗</a><a href="${LINKS.holfuy}" target="_blank">Holfuy 1329 ↗</a><a href="${LINKS.iwindMorne}" target="_blank">iWind Le Morne ↗</a><a href="${LINKS.wgPoste}" target="_blank">Windguru Poste Lafayette ↗</a><a href="${LINKS.windy}" target="_blank">Windy ↗</a><a href="${EN ? LINKS.mmsBulletinEn : LINKS.mmsBulletin}" target="_blank">${T('Bulletin Météo Maurice', 'Mauritius Met bulletin')} ↗</a></div></div>`;
 }
 
 function render() {
   const app = document.getElementById('app');
+  if (typeof DATA === 'undefined' || !DATA) return;
   app.innerHTML = (tab === 'today' || tab === 'sea' ? mmsBanner(MMS) : '') + { today: viewToday, spots: viewSpots, week: viewWeek, sea: viewSea }[tab]();
   app.querySelectorAll('[data-spot]').forEach(el => el.onclick = () => { selSpot = el.dataset.spot; if (tab === 'spots') { tab = 'today'; syncNav(); } render(); });
   app.querySelectorAll('[data-day]').forEach(el => el.onclick = () => { selDay = +el.dataset.day; render(); });

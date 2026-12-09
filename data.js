@@ -34,7 +34,7 @@ const SPOTS = [
   { id: 'morne', name: 'Le Morne',        zone: T('Sud-Ouest', 'South-West'), lat: -20.455, lon: 57.315,
     live: { id: 211, name: 'Le Morne (iWind)' }, note: T('Lagon + One Eye (vagues)', 'Lagoon + One Eye (waves)') },
   { id: 'poste', name: 'Poste Lafayette', zone: T('Est', 'East'),             lat: -20.130, lon: 57.752,
-    note: T('Côte au vent, plus fort et plus haché', 'Windward coast, stronger and choppier') },
+    wgStation: 15322, note: T('Côte au vent, plus fort et plus haché', 'Windward coast, stronger and choppier') },
 ];
 
 const MAURITIUS = { lat: -20.2, lon: 57.55 };
@@ -404,6 +404,9 @@ const embedHolfuy = id => `https://widget.holfuy.com/?station=${id}&su=knots&t=C
    par scripts/bulletin_mms.py via la tâche planifiée)
    ========================================================= */
 LINKS.iwindMorne = 'https://www.iwind.at/spot/211';
+LINKS.wgPoste = 'https://www.windguru.cz/station/15322';
+// Widget officiel Windguru (station 15322, Poste Lafayette)
+const embedWindguruStation = id => `https://www.windguru.cz/wglive-iframe.php?s=${id}&wj=knots&tj=c&m=3&gsize=300&msize=300&show=n,g,c&direct=1`;
 LINKS.mmsBulletin = 'https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php';
 LINKS.mmsBulletinEn = 'https://metservice.intnet.mu/forecast-bulletin-english-mauritius.php';
 

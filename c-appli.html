@@ -248,7 +248,8 @@ function map() {
   return `<div class="cols"><div>${mapBlock()}
     <section><h2>Windy <small>${T('animation en direct', 'live animation')}</small></h2><iframe src="${embedWindy()}" height="360" loading="lazy"></iframe></section></div>
     <div><section><h2>Anse la Raie <small>Holfuy · ${T('temps réel', 'real time')}</small></h2><iframe src="${embedHolfuy(1329)}" height="300" loading="lazy"></iframe></section>
-    <section><h2>Le Morne <small>iWind · ${T('temps réel', 'real time')}</small></h2><iframe src="${LINKS.iwindMorne}" height="440" loading="lazy"></iframe></section></div></div>`;
+    <section><h2>Le Morne <small>iWind · ${T('temps réel', 'real time')}</small></h2><iframe src="${LINKS.iwindMorne}" height="440" loading="lazy"></iframe></section>
+    <section><h2>Poste Lafayette <small>Windguru · ${T('temps réel', 'real time')}</small></h2><iframe src="${embedWindguruStation(15322)}" height="320" loading="lazy"></iframe></section></div></div>`;
 }
 
 function sea() {

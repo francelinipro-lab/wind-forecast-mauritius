@@ -1,10 +1,10 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-10T05:00+04:00",
+  "recupere_le": "2026-12-10T17:00+04:00",
   "emis": {
-    "heure": "04h30",
+    "heure": "16h30",
     "date": "jeudi 10 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 04h30 jeudi 10 décembre 2026."
+    "texte": "Communiqué de la météo pour Maurice émis à 16h30 jeudi 10 décembre 2026."
   },
   "bandeaux": [],
   "alertes": [
@@ -12,7 +12,7 @@
       "niveau": "info",
       "icone": "🌀",
       "titre": "Cyclone Bertrand sous surveillance",
-      "texte": "\"BERTRAND\" s'est affaibli en un cyclone tropical durant la nuit."
+      "texte": "A 16h00, le cyclone tropical \"BERTRAND\" était centré autour du point 8.5 degrés sud en latitude et 78.0 degrés est en longitude, soit à environ 630 km à l’est sud-est de Diego Garcia."
     }
   ],
   "ciel": {
@@ -20,43 +20,42 @@
     "label": "Averses"
   },
   "situation": [
-    "Un vent léger souffle sur notre région."
+    "Un courant d'air léger circule sur notre région."
   ],
   "previsions": [
-    "Beau temps ce matin.",
-    "Des développements nuageux sont prévus cet après-midi à l'ouest et nord-ouest avec des averses localisées.",
-    "Les averses pourraient être temporairement modérées.",
+    "Mi-couvert dans la soirée au sud-ouest et sur le plateau central avec quelques averses localisées.",
+    "Beau temps durant la nuit et demain matin.",
+    "La température minimale sera entre 19 et 22 degrés Celsius sur le plateau central et entre 23 et 25 degrés Celsius sur les régions côtières.",
+    "Des développements nuageux sont attendus dans l'après-midi au nord-ouest, à l'ouest et sur le plateau central avec des averses localisées.",
     "Mi-couvert ailleurs.",
-    "La température maximale sera entre 26 et 28 degrés Celsius sur le plateau central et entre 30 et 33 degrés Celsius sur les régions côtières.",
-    "Le ciel s'éclaircira dans la soirée et il fera beau durant la nuit.",
-    "La température minimale sera entre 20 et 22 degrés Celsius sur le plateau central et entre 24 et 26 degrés Celsius sur les régions côtières.",
-    "Le vent soufflera du sud-est à environ 15 km/h devenant variable la nuit.",
+    "La température maximale sera légèrement supérieure à la moyenne et sera entre 27 et 29 degrés Celsius sur le plateau central et entre 30 et 34 degrés Celsius sur les régions côtières.",
+    "Le vent sera variable durant la nuit et soufflera du sud-est à environ 15 km/h demain au cours de la journée.",
     "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 2 mètres."
   ],
   "vent": null,
   "mer": [
     "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 2 mètres."
   ],
-  "info": "\"BERTRAND\" s'est affaibli en un cyclone tropical durant la nuit. A 04h00, \"BERTRAND\" était centré autour du point 7.9 degrés sud en latitude et 79.0 degrés est en longitude, soit à environ 730 km à l’est de Diego Garcia. Il se déplace vers le sud-ouest à environ 06 km/h.",
+  "info": "A 16h00, le cyclone tropical \"BERTRAND\" était centré autour du point 8.5 degrés sud en latitude et 78.0 degrés est en longitude, soit à environ 630 km à l’est sud-est de Diego Garcia. Il se déplace vers le sud-ouest à environ 10 km/h.",
   "marees": {
     "hautes": [
       {
-        "time": "13h00",
+        "time": "02h21",
         "demain": false
       },
       {
-        "time": "02h21",
-        "demain": true
+        "time": "13h28",
+        "demain": false
       }
     ],
     "basses": [
       {
-        "time": "07h03",
+        "time": "19h51",
         "demain": false
       },
       {
-        "time": "19h51",
-        "demain": false
+        "time": "07h28",
+        "demain": true
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
@@ -65,13 +64,13 @@
     "lever": "05h23",
     "coucher": "18h42"
   },
-  "pression_hpa": 1014,
+  "pression_hpa": 1013,
   "a_jour": true,
   "en": {
     "emis": {
-      "heure": "04h30",
+      "heure": "16h30",
       "date": "Thursday 10 December 2026",
-      "texte": "Weather news for Mauritius issued at 04h30 on Thursday 10 December 2026."
+      "texte": "Weather news for Mauritius issued at 16h30 on Thursday 10 December 2026."
     },
     "bandeaux": [],
     "alertes": [
@@ -79,7 +78,7 @@
         "niveau": "info",
         "icone": "🌀",
         "titre": "Cyclone Bertrand being monitored",
-        "texte": "\"BERTRAND\" has weakened into a tropical cyclone during the night."
+        "texte": "At 16h00, Tropical cyclone \"BERTRAND\" was centred around the point 8.5 degrees South in latitude and 78.0 degrees East in longitude, that is at about 630 km to the East-southeast of Diego Garcia."
       }
     ],
     "ciel": {
@@ -87,17 +86,16 @@
       "label": "Showers"
     },
     "situation": [
-      "A light wind is blowing over our region."
+      "A light airstream is flowing over our region."
     ],
     "previsions": [
-      "Fair weather this morning.",
-      "Cloud developments are expected in the afternoon to the West and Northwest with localised showers.",
-      "The showers may be temporarily moderate.",
+      "Partly cloudy in the evening to the Southwest and over the central plateau with few localised showers.",
+      "Fair weather tonight and tomorrow morning.",
+      "The minimum temperature will be between 19 and 22 degrees Celsius over the central plateau and between 23 and 25 degrees Celsius over the coastal regions.",
+      "Cloud developments are expected in the afternoon to the Northwest, to the West and over the central plateau with localised showers.",
       "Partly cloudy elsewhere.",
-      "The maximum temperature will be between 26 and 28 degrees Celsius over the central plateau and between 30 and 33 degrees Celsius over the coastal regions.",
-      "The sky will clear up in the evening and the weather will be fair during the night.",
-      "The minimum temperature will be between 20 and 22 degrees Celsius over the central plateau and between 24 and 26 degrees Celsius over the coastal regions.",
-      "The wind will blow from the Southeast at about 15 km/h, becoming variable at night.",
+      "The maximum temperature will be slightly above the mean and will be between 27 and 29 degrees Celsius over the central plateau and between 30 and 34 degrees Celsius over the coastal regions.",
+      "The wind will be variable tonight and will blow from the Southeast at about 15 km/h tomorrow during the day.",
       "Sea moderate beyond the reefs with Southwesterly swells of the order of 2 metres."
     ],
     "vent": {
@@ -109,7 +107,7 @@
     "mer": [
       "Sea moderate beyond the reefs with Southwesterly swells of the order of 2 metres."
     ],
-    "info": "\"BERTRAND\" has weakened into a tropical cyclone during the night. At 16h00, \"BERTRAND\" was centred around the point 7.9 degrees South in latitude and 79.0 degrees East in longitude, that is at about 730 km to the East of Diego Garcia. It is moving towards the Southwest at about 06 km/h.",
+    "info": "At 16h00, Tropical cyclone \"BERTRAND\" was centred around the point 8.5 degrees South in latitude and 78.0 degrees East in longitude, that is at about 630 km to the East-southeast of Diego Garcia. It is moving towards the Southwest at about 10 km/h.",
     "a_jour": true
   }
 }

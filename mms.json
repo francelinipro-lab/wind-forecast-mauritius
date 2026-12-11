@@ -1,10 +1,10 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-11T05:10+04:00",
+  "recupere_le": "2026-12-11T17:00+04:00",
   "emis": {
-    "heure": "04h30",
+    "heure": "16h30",
     "date": "vendredi 11 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 04h30 vendredi 11 décembre 2026."
+    "texte": "Communiqué de la météo pour Maurice émis à 16h30 vendredi 11 décembre 2026."
   },
   "bandeaux": [],
   "alertes": [
@@ -12,7 +12,7 @@
       "niveau": "info",
       "icone": "🌀",
       "titre": "Cyclone Bertrand sous surveillance",
-      "texte": "Durant les dernières heures, le cyclone tropical \"BERTRAND\" s'est intensifié en un cyclone tropical intense et était centré autour du point 8.9 degrés sud en latitude et 76.7 degrés est en longitude, soit à environ 500 km à l’est sud-est de Diego Garcia."
+      "texte": "A 16h00, le cyclone tropical intense \"BERTRAND\" était centré autour du point 9.9 degrés sud en latitude et 75.3 degrés est en longitude, soit à environ 1675 km à nord-est de Rodrigues."
     }
   ],
   "ciel": {
@@ -23,39 +23,39 @@
     "Un courant d'air léger circule sur notre région."
   ],
   "previsions": [
-    "Beau temps ce matin.",
-    "Des développements nuageux sont attendus dans l'après-midi au nord-ouest, à l'ouest et sur le plateau central avec des averses localisées.",
+    "Essentiellement beau durant la nuit.",
+    "La température minimale sera entre 19 et 22 degrés Celsius sur le plateau central et entre 23 et 25 degrés Celsius sur les régions côtières.",
+    "Beau temps demain matin.",
+    "Des développements nuageux sont attendus dans l'après-midi à l'ouest, au nord-ouest et sur le plateau central avec quelques averses localisées.",
     "Mi-couvert ailleurs.",
     "La température maximale sera légèrement supérieure à la moyenne et sera entre 27 et 29 degrés Celsius sur le plateau central et entre 30 et 34 degrés Celsius sur les régions côtières.",
-    "Beau temps durant la nuit.",
-    "La température minimale sera entre 19 et 22 degrés Celsius sur le plateau central et entre 23 et 25 degrés Celsius sur les régions côtières.",
-    "Le vent soufflera du sud-est à environ 15 km/h, devenant variable durant la nuit.",
+    "Le vent soufflera du sud-est d'environ 15 km/h.",
     "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 2 mètres."
   ],
   "vent": null,
   "mer": [
     "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 2 mètres."
   ],
-  "info": "Durant les dernières heures, le cyclone tropical \"BERTRAND\" s'est intensifié en un cyclone tropical intense et était centré autour du point 8.9 degrés sud en latitude et 76.7 degrés est en longitude, soit à environ 500 km à l’est sud-est de Diego Garcia. Il se déplace vers le l'ouest-sud-ouest à environ 12 km/h.",
+  "info": "A 16h00, le cyclone tropical intense \"BERTRAND\" était centré autour du point 9.9 degrés sud en latitude et 75.3 degrés est en longitude, soit à environ 1675 km à nord-est de Rodrigues. Il se déplace vers le l'ouest-sud-ouest à environ 14 km/h.",
   "marees": {
     "hautes": [
       {
-        "time": "13h28",
+        "time": "02h53",
         "demain": false
       },
       {
-        "time": "02h53",
-        "demain": true
+        "time": "13h57",
+        "demain": false
       }
     ],
     "basses": [
       {
-        "time": "07h28",
+        "time": "20h19",
         "demain": false
       },
       {
-        "time": "20h19",
-        "demain": false
+        "time": "07h54",
+        "demain": true
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
@@ -68,9 +68,9 @@
   "a_jour": true,
   "en": {
     "emis": {
-      "heure": "04h30",
+      "heure": "16h30",
       "date": "Friday 11 December 2026",
-      "texte": "Weather news for Mauritius issued at 04h30 on Friday 11 December 2026."
+      "texte": "Weather news for Mauritius issued at 16h30 on Friday 11 December 2026."
     },
     "bandeaux": [],
     "alertes": [
@@ -78,7 +78,7 @@
         "niveau": "info",
         "icone": "🌀",
         "titre": "Cyclone Bertrand being monitored",
-        "texte": "During the past hours, the Tropical cyclone \"BERTRAND\" has intensified into an intense tropical cyclone and it was centred around the point 8.9 degrees South in latitude and 76.7 degrees East in longitude, that is at about 500 km to the East-Southeast of Diego Garcia."
+        "texte": "At 16h00, intense tropical cyclone \"BERTRAND\" was centred around the point 9.9 degrees South in latitude and 75.3 degrees East in longitude, that is at about 1675 km to the Northeast of Rodrigues."
       }
     ],
     "ciel": {
@@ -89,13 +89,13 @@
       "A light airstream is flowing over our region."
     ],
     "previsions": [
-      "Fair weather this morning.",
-      "Cloud developments are expected in the afternoon to the Northwest, to the West and over the central plateau with localised showers.",
+      "Mainly fair during the night.",
+      "The minimum temperature will be between 19 and 22 degrees Celsius over the central plateau and between 23 and 25 degrees Celsius over the coastal regions.",
+      "Fair weather tomorrow morning.",
+      "Cloud developments are expected in the afternoon to the West, to the Northwest and over the central plateau with few localised showers.",
       "Partly cloudy elsewhere.",
       "The maximum temperature will be slightly above the normal and will be between 27 and 29 degrees Celsius over the central plateau and between 30 and 34 degrees Celsius over the coastal regions.",
-      "Fair weather during the night.",
-      "The minimum temperature will be between 19 and 22 degrees Celsius over the central plateau and between 23 and 25 degrees Celsius over the coastal regions.",
-      "The wind will blow from the Southeast at about 15 km/h, becoming variable during the night.",
+      "The wind will blow from the Southeast at about 15 km/h.",
       "Sea moderate beyond the reefs with Southwesterly swells of the order of 2 metres."
     ],
     "vent": {
@@ -107,7 +107,7 @@
     "mer": [
       "Sea moderate beyond the reefs with Southwesterly swells of the order of 2 metres."
     ],
-    "info": "During the past hours, the Tropical cyclone \"BERTRAND\" has intensified into an intense tropical cyclone and it was centred around the point 8.9 degrees South in latitude and 76.7 degrees East in longitude, that is at about 500 km to the East-Southeast of Diego Garcia. It is moving towards the West-Southwest at about 12 km/h.",
+    "info": "At 16h00, intense tropical cyclone \"BERTRAND\" was centred around the point 9.9 degrees South in latitude and 75.3 degrees East in longitude, that is at about 1675 km to the Northeast of Rodrigues. It is moving towards the West-Southwest at about 14 km/h.",
     "a_jour": true
   }
 }

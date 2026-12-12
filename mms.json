@@ -1,10 +1,10 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-11T17:00+04:00",
+  "recupere_le": "2026-12-12T05:00+04:00",
   "emis": {
-    "heure": "16h30",
-    "date": "vendredi 11 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 16h30 vendredi 11 décembre 2026."
+    "heure": "04h30",
+    "date": "samedi 12 décembre 2026",
+    "texte": "Communiqué de la météo pour Maurice émis à 04h30 samedi 12 décembre 2026."
   },
   "bandeaux": [],
   "alertes": [
@@ -12,7 +12,7 @@
       "niveau": "info",
       "icone": "🌀",
       "titre": "Cyclone Bertrand sous surveillance",
-      "texte": "A 16h00, le cyclone tropical intense \"BERTRAND\" était centré autour du point 9.9 degrés sud en latitude et 75.3 degrés est en longitude, soit à environ 1675 km à nord-est de Rodrigues."
+      "texte": "A 04h00, le cyclone tropical intense \"BERTRAND\" était centré autour du point 11.3 degrés sud en latitude et 73.3 degrés est en longitude, soit à environ 1935 km à l'est-nord-est de Maurice."
     }
   ],
   "ciel": {
@@ -23,54 +23,56 @@
     "Un courant d'air léger circule sur notre région."
   ],
   "previsions": [
-    "Essentiellement beau durant la nuit.",
-    "La température minimale sera entre 19 et 22 degrés Celsius sur le plateau central et entre 23 et 25 degrés Celsius sur les régions côtières.",
-    "Beau temps demain matin.",
-    "Des développements nuageux sont attendus dans l'après-midi à l'ouest, au nord-ouest et sur le plateau central avec quelques averses localisées.",
+    "Il fera beau ce matin.",
+    "Des développements nuageux sont attendus dans l'après-midi à l'ouest, au nord-ouest et sur le plateau central avec des averses localisées.",
     "Mi-couvert ailleurs.",
     "La température maximale sera légèrement supérieure à la moyenne et sera entre 27 et 29 degrés Celsius sur le plateau central et entre 30 et 34 degrés Celsius sur les régions côtières.",
-    "Le vent soufflera du sud-est d'environ 15 km/h.",
+    "Quelques averses localisées pourraient persister au nord-ouest dans la soirée.",
+    "Mi-couvert ailleurs.",
+    "Essentiellement beau durant la nuit.",
+    "La température minimale sera entre 19 et 22 degrés Celsius sur le plateau central et entre 23 et 25 degrés Celsius sur les régions côtières.",
+    "Le vent soufflera de l'est-sud-est d'environ 15 km/h.",
     "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 2 mètres."
   ],
   "vent": null,
   "mer": [
     "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 2 mètres."
   ],
-  "info": "A 16h00, le cyclone tropical intense \"BERTRAND\" était centré autour du point 9.9 degrés sud en latitude et 75.3 degrés est en longitude, soit à environ 1675 km à nord-est de Rodrigues. Il se déplace vers le l'ouest-sud-ouest à environ 14 km/h.",
+  "info": "A 04h00, le cyclone tropical intense \"BERTRAND\" était centré autour du point 11.3 degrés sud en latitude et 73.3 degrés est en longitude, soit à environ 1935 km à l'est-nord-est de Maurice. Il se déplace vers le sud-ouest à environ 20 km/h.",
   "marees": {
     "hautes": [
       {
-        "time": "02h53",
+        "time": "13h57",
         "demain": false
       },
       {
-        "time": "13h57",
-        "demain": false
+        "time": "03h26",
+        "demain": true
       }
     ],
     "basses": [
       {
-        "time": "20h19",
+        "time": "07h54",
         "demain": false
       },
       {
-        "time": "07h54",
-        "demain": true
+        "time": "20h48",
+        "demain": false
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
   },
   "soleil": {
     "lever": "05h23",
-    "coucher": "18h42"
+    "coucher": "18h43"
   },
-  "pression_hpa": 1013,
+  "pression_hpa": 1014,
   "a_jour": true,
   "en": {
     "emis": {
-      "heure": "16h30",
-      "date": "Friday 11 December 2026",
-      "texte": "Weather news for Mauritius issued at 16h30 on Friday 11 December 2026."
+      "heure": "04h30",
+      "date": "Saturday 12 December 2026",
+      "texte": "Weather news for Mauritius issued at 04h30 on Saturday 12 December 2026."
     },
     "bandeaux": [],
     "alertes": [
@@ -78,7 +80,7 @@
         "niveau": "info",
         "icone": "🌀",
         "titre": "Cyclone Bertrand being monitored",
-        "texte": "At 16h00, intense tropical cyclone \"BERTRAND\" was centred around the point 9.9 degrees South in latitude and 75.3 degrees East in longitude, that is at about 1675 km to the Northeast of Rodrigues."
+        "texte": "At 04h00, intense tropical cyclone \"BERTRAND\" was centred around the point 11.3 degrees South in latitude and 73.3 degrees East in longitude, that is at about 1935 km to the East Northeast of Mauritius."
       }
     ],
     "ciel": {
@@ -89,13 +91,15 @@
       "A light airstream is flowing over our region."
     ],
     "previsions": [
-      "Mainly fair during the night.",
-      "The minimum temperature will be between 19 and 22 degrees Celsius over the central plateau and between 23 and 25 degrees Celsius over the coastal regions.",
-      "Fair weather tomorrow morning.",
-      "Cloud developments are expected in the afternoon to the West, to the Northwest and over the central plateau with few localised showers.",
+      "Fair this morning.",
+      "Cloud developments are expected in the afternoon to the West, to the Northwest and over the central plateau with localised showers.",
       "Partly cloudy elsewhere.",
       "The maximum temperature will be slightly above the normal and will be between 27 and 29 degrees Celsius over the central plateau and between 30 and 34 degrees Celsius over the coastal regions.",
-      "The wind will blow from the Southeast at about 15 km/h.",
+      "Few localised showers may persist to the Northwest in the evening.",
+      "Partly cloudy elsewhere.",
+      "Mainly fair tonight.",
+      "The minimum temperature will be between 19 and 22 degrees Celsius over the central plateau and between 23 and 25 degrees Celsius over the coastal regions.",
+      "The wind will blow from the East-Southeast at about 15 km/h.",
       "Sea moderate beyond the reefs with Southwesterly swells of the order of 2 metres."
     ],
     "vent": {
@@ -107,7 +111,7 @@
     "mer": [
       "Sea moderate beyond the reefs with Southwesterly swells of the order of 2 metres."
     ],
-    "info": "At 16h00, intense tropical cyclone \"BERTRAND\" was centred around the point 9.9 degrees South in latitude and 75.3 degrees East in longitude, that is at about 1675 km to the Northeast of Rodrigues. It is moving towards the West-Southwest at about 14 km/h.",
+    "info": "At 04h00, intense tropical cyclone \"BERTRAND\" was centred around the point 11.3 degrees South in latitude and 73.3 degrees East in longitude, that is at about 1935 km to the East Northeast of Mauritius. It is moving towards the Southwest at about 20 km/h.",
     "a_jour": true
   }
 }

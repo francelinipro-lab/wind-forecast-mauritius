@@ -1,10 +1,10 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-13T05:00+04:00",
+  "recupere_le": "2026-12-13T17:00+04:00",
   "emis": {
-    "heure": "04h30",
+    "heure": "16h30",
     "date": "dimanche 13 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 04h30 dimanche 13 décembre 2026."
+    "texte": "Communiqué de la météo pour Maurice émis à 16h30 dimanche 13 décembre 2026."
   },
   "bandeaux": [],
   "alertes": [
@@ -12,59 +12,65 @@
       "niveau": "orange",
       "icone": "⛔",
       "titre": "Sorties en mer déconseillées",
-      "texte": "Les sorties en haute mer sont déconseillées à partir de cet après-midi."
+      "texte": "Les sorties en haute mer sont déconseillées."
+    },
+    {
+      "niveau": "jaune",
+      "icone": "⛈️",
+      "titre": "Risque d'orages",
+      "texte": "Ces averses pourraient être temporairement modérées avec risques d'orages."
     },
     {
       "niveau": "info",
       "icone": "🌀",
-      "titre": "Cyclone Bertrand sous surveillance",
-      "texte": "A 04h00, le cyclone tropical intense \"BERTRAND\" était centré autour du point 13.8 degrés sud en latitude et 69.6 degrés est en longitude, soit à environ 930 km au nord-est de Rodrigues."
+      "titre": "Système tropical sous surveillance",
+      "texte": "A 16h00 le cyclone tropical intense BERTRAND était centré autour du point 14.4 degrés sud en latitude et 68.2 degrés est en longitude, soit à environ 780 km au nord-est de Rodrigues."
     }
   ],
   "ciel": {
-    "emoji": "🌦️",
-    "label": "Averses"
+    "emoji": "⛈️",
+    "label": "Orageux"
   },
   "situation": [
-    "Un courant d'air léger à modéré circule sur notre région.",
-    "Des nuages associés à une faible ligne d'instabilité venant de l'est influenceront le temps local à partir de cet après-midi."
+    "Des nuages associés à une ligne d'instabilité venant de l'est influencent le temps local."
   ],
   "previsions": [
-    "Beau temps ce matin.",
-    "Des développements nuageux sont attendus cet après-midi au nord-ouest, à l'ouest et sur le plateau central avec des averses localisées.",
-    "Mi-couvert ailleurs avec quelques averses.",
+    "Périodes nuageuses cette nuit et demain matin avec des averses surtout sur la moitié est de l'île et sur le plateau central.",
+    "Ces averses pourraient être temporairement modérées avec risques d'orages.",
+    "La température minimale sera entre 19 et 21 degrés Celsius sur le plateau central et entre 23 et 26 degrés Celsius sur les régions côtières.",
+    "Des développements nuageux sont attendus dans l'après-midi au nord-ouest, à l'ouest et sur le plateau central avec quelques averses localisées.",
+    "Mi-couvert ailleurs.",
     "La température maximale sera entre 26 et 28 degrés Celsius sur le plateau central et entre 30 et 33 degrés Celsius sur les régions côtières.",
-    "Mi-couvert durant la nuit, devenant parfois nuageux principalement sur les hauteurs avec quelques averses.",
-    "La température minimale sera entre 19 et 21 degrés Celsius sur le plateau central et entre 23 et 25 degrés Celsius sur les régions côtières.",
-    "Le vent soufflera du sud-est de 10 à 20 km/h.",
-    "Mer agitée au-delà des récifs, devenant graduellement forte dans l'après-midi avec des houles de l'ordre de 2 mètres 50.",
-    "Les sorties en haute mer sont déconseillées à partir de cet après-midi."
+    "Le vent souffle du sud-est à environ 15 km/h avec des pointes sous les averses.",
+    "Mer forte au-delà des récifs avec des houles de l'ordre de 2 mètres 50.",
+    "Les sorties en haute mer sont déconseillées.",
+    "Conseil pratique: En cas d'orages, le public est conseillé de rester à l'abri et d'éviter les plaines, les randonnées, les sorties en mer et de ne pas s'abriter sous les arbres."
   ],
   "vent": null,
   "mer": [
-    "Mer agitée au-delà des récifs, devenant graduellement forte dans l'après-midi avec des houles de l'ordre de 2 mètres 50.",
-    "Les sorties en haute mer sont déconseillées à partir de cet après-midi."
+    "Mer forte au-delà des récifs avec des houles de l'ordre de 2 mètres 50.",
+    "Les sorties en haute mer sont déconseillées."
   ],
-  "info": "A 04h00, le cyclone tropical intense \"BERTRAND\" était centré autour du point 13.8 degrés sud en latitude et 69.6 degrés est en longitude, soit à environ 930 km au nord-est de Rodrigues. Il se déplace vers le sud-ouest à environ 20 km/h.",
+  "info": "A 16h00 le cyclone tropical intense BERTRAND était centré autour du point 14.4 degrés sud en latitude et 68.2 degrés est en longitude, soit à environ 780 km au nord-est de Rodrigues. Il se déplace vers le sud-ouest à environ 20 km/h.",
   "marees": {
     "hautes": [
       {
-        "time": "14h27",
+        "time": "04h02",
         "demain": false
       },
       {
-        "time": "04h02",
-        "demain": true
+        "time": "15h02",
+        "demain": false
       }
     ],
     "basses": [
       {
-        "time": "08h25",
+        "time": "21h20",
         "demain": false
       },
       {
-        "time": "21h20",
-        "demain": false
+        "time": "09h04",
+        "demain": true
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
@@ -73,13 +79,13 @@
     "lever": "05h24",
     "coucher": "18h43"
   },
-  "pression_hpa": 1012,
+  "pression_hpa": 1011,
   "a_jour": true,
   "en": {
     "emis": {
-      "heure": "04h30",
+      "heure": "16h30",
       "date": "Sunday 13 December 2026",
-      "texte": "Weather news for Mauritius issued at 04h30 on Sunday 13 December 2026."
+      "texte": "Weather news for Mauritius issued at 16h30 on Sunday 13 December 2026."
     },
     "bandeaux": [],
     "alertes": [
@@ -87,45 +93,51 @@
         "niveau": "orange",
         "icone": "⛔",
         "titre": "Sea ventures not advised",
-        "texte": "Ventures in the open sea are not advised as from this afternoon."
+        "texte": "Ventures in the open sea are not advised."
+      },
+      {
+        "niveau": "jaune",
+        "icone": "⛈️",
+        "titre": "Thunderstorm risk",
+        "texte": "These showers maybe temporarily moderate with risk of thunderstorms."
       },
       {
         "niveau": "info",
         "icone": "🌀",
         "titre": "Cyclone Bertrand being monitored",
-        "texte": "At 04h00, intense tropical cyclone \"BERTRAND\" was centred around the point 13.8 degrees South in latitude and 69.6 degrees East in longitude, that is about 930 km to the Northeast of Rodrigues."
+        "texte": "At 16h00, intense tropical cyclone \"BERTRAND\" was centred around the point 14.4 degrees South in latitude and 68.2 degrees East in longitude, that is about 780 km to the Northeast of Rodrigues."
       }
     ],
     "ciel": {
-      "emoji": "🌦️",
-      "label": "Showers"
+      "emoji": "⛈️",
+      "label": "Stormy"
     },
     "situation": [
-      "A light to moderate airstream is flowing over our region.",
-      "Clouds associated with a weak instability line coming from the East will influence the local weather as from this afternoon."
+      "Clouds associated with an instability line coming from the East are influencing the local weather."
     ],
     "previsions": [
-      "Fair weather this morning.",
-      "Cloud developments are expected this afternoon to the Northwest, to the west and over the central plateau with localised showers.",
-      "Partly cloudy elsewhere with few showers.",
+      "Cloudy periods tonight anD tomorrow morning with showers mainly over the Eastern half of the island and over the Central Plateau.",
+      "These showers maybe temporarily moderate with risk of thunderstorms.",
+      "The minimum temperature will be between 19 and 21 degrees Celsius over the central plateau and between 23 and 26 degrees Celsius over the coastal regions.",
+      "Cloud developments are expected tomorrow afternoon to the Northwest, West and over the Central Plateau with few localised showers.",
+      "Partly cloudy elsewhere.",
       "The maximum temperature will be between 26 and 28 degrees Celsius over the central plateau and between 30 and 33 degrees Celsius over the coastal regions.",
-      "Partly cloudy tonight, becoming cloudy at times mainly over the highgrounds with few showers.",
-      "The minimum temperature will be between 19 and 21 degrees Celsius over the central plateau and between 23 and 25 degrees Celsius over the coastal regions.",
-      "Wind will blow from the Southeast 10 to 20 km/h.",
-      "Sea moderate beyond the reefs, gradually becoming rough in the afternoon with swells of the order of 2 metres 50.",
-      "Ventures in the open sea are not advised as from this afternoon."
+      "Wind will blow from the Southeast at about 15 km/h with peaks in showers.",
+      "Sea rough beyond the reefs with swells of the order of 2 metres 50.",
+      "Ventures in the open sea are not advised.",
+      "Practical advice: In the event of thunderstorms, the public is advised to stay under shelter and to avoid open plains, hiking, going out at sea and also not to take shelter under trees."
     ],
     "vent": {
-      "texte": "Wind will blow from the Southeast 10 to 20 km/h.",
+      "texte": "Wind will blow from the Southeast at about 15 km/h with peaks in showers.",
       "direction": "SE",
-      "kmh": 20,
-      "noeuds": 11
+      "kmh": 15,
+      "noeuds": 8
     },
     "mer": [
-      "Sea moderate beyond the reefs, gradually becoming rough in the afternoon with swells of the order of 2 metres 50.",
-      "Ventures in the open sea are not advised as from this afternoon."
+      "Sea rough beyond the reefs with swells of the order of 2 metres 50.",
+      "Ventures in the open sea are not advised."
     ],
-    "info": "At 04h00, intense tropical cyclone \"BERTRAND\" was centred around the point 13.8 degrees South in latitude and 69.6 degrees East in longitude, that is about 930 km to the Northeast of Rodrigues. It is moving towards the Southwest at about 20 km/h.",
+    "info": "At 16h00, intense tropical cyclone \"BERTRAND\" was centred around the point 14.4 degrees South in latitude and 68.2 degrees East in longitude, that is about 780 km to the Northeast of Rodrigues. It is moving towards the Southwest at about 20 km/h.",
     "a_jour": true
   }
 }

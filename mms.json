@@ -1,6 +1,6 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-13T17:00+04:00",
+  "recupere_le": "2026-12-14T05:00+04:00",
   "emis": {
     "heure": "16h30",
     "date": "dimanche 13 décembre 2026",
@@ -80,7 +80,7 @@
     "coucher": "18h43"
   },
   "pression_hpa": 1011,
-  "a_jour": true,
+  "a_jour": false,
   "en": {
     "emis": {
       "heure": "16h30",
@@ -138,6 +138,6 @@
       "Ventures in the open sea are not advised."
     ],
     "info": "At 16h00, intense tropical cyclone \"BERTRAND\" was centred around the point 14.4 degrees South in latitude and 68.2 degrees East in longitude, that is about 780 km to the Northeast of Rodrigues. It is moving towards the Southwest at about 20 km/h.",
-    "a_jour": true
+    "a_jour": false
   }
 }

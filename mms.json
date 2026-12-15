@@ -1,10 +1,10 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-14T17:00+04:00",
+  "recupere_le": "2026-12-15T05:00+04:00",
   "emis": {
-    "heure": "16h30",
-    "date": "lundi 14 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 16h30 lundi 14 décembre 2026."
+    "heure": "04h30",
+    "date": "mardi 15 décembre 2026",
+    "texte": "Communiqué de la météo pour Maurice émis à 04h30 mardi 15 décembre 2026."
   },
   "bandeaux": [],
   "alertes": [
@@ -18,7 +18,7 @@
       "niveau": "info",
       "icone": "🌀",
       "titre": "Système tropical sous surveillance",
-      "texte": "A 16h00 le cyclone tropical intense BERTRAND était centré autour du point 17.2 degrés sud en latitude et 67.5 degrés est en longitude, soit à environ 515 km au nord-est de Rodrigues."
+      "texte": "Durant la nuit, BERTRAND s'est affaibli en un cyclone tropical et à 04h00 ce matin, il était centré à environ 435 km à l'est-nord-est de Rodrigues, soit en latitude 19.0 degrés sud et longitude 67.5 degrés est."
     }
   ],
   "ciel": {
@@ -29,55 +29,64 @@
     "Un courant d'air léger circule sur la région."
   ],
   "previsions": [
-    "Essentiellement beau cette nuit et demain matin.",
-    "La température minimale sera entre 19 et 21 degrés Celsius sur le plateau central et entre 23 et 25 degrés Celsius dans les régions côtières.",
-    "Des développements nuageux temporaires sont attendus dans l'après-midi à l'ouest, au nord-ouest et sur une partie du plateau central avec quelques averses localisées.",
-    "Mi-couvert ailleurs.",
-    "La température maximale sera entre 27 et 29 degrés Celsius sur le plateau central et entre 31 et 34 degrés Celsius dans les régions côtières.",
-    "Le vent soufflera du sud-est à environ 15 km/h.",
-    "Mer forte au-delà des récifs avec des houles de l'ordre de 2 mètres 50.",
+    "Beau temps ce matin.",
+    "Des développements nuageux temporaires sont attendus dans l'après-midi au nord-ouest et sur une partie du plateau central avec quelques averses localisées.",
+    "Ailleurs le ciel sera mi-couvert en général.",
+    "La température maximale sera légèrement supérieure à la moyenne et sera entre 27 et 29 degrés Celsius sur le plateau central et entre 31 et 34 degrés Celsius sur les régions côtières.",
+    "Mi-couvert à parfois nuageux durant la nuit avec quelques averses occasionnelles à l'est, au sud et sur les hauteurs.",
+    "La température minimale sera entre 20 et 22 degrés Celsius sur le plateau central et entre 24 et 26 degrés Celsius sur les régions côtières.",
+    "Vent léger et variable tôt ce matin, soufflant du sud-est de 10 à 20 km/h au cours de la journée.",
+    "Mer forte au-delà des récifs avec des houles du secteur est de l'ordre de 2 mètres 50.",
     "Les sorties en haute mer sont déconseillées."
   ],
-  "vent": null,
+  "vent": {
+    "texte": "Vent léger et variable tôt ce matin, soufflant du sud-est de 10 à 20 km/h au cours de la journée.",
+    "direction": "SE",
+    "deg": 135,
+    "kmh": 20,
+    "noeuds": 11,
+    "rafales_kmh": null,
+    "rafales_noeuds": null
+  },
   "mer": [
-    "Mer forte au-delà des récifs avec des houles de l'ordre de 2 mètres 50.",
+    "Mer forte au-delà des récifs avec des houles du secteur est de l'ordre de 2 mètres 50.",
     "Les sorties en haute mer sont déconseillées."
   ],
-  "info": "A 16h00 le cyclone tropical intense BERTRAND était centré autour du point 17.2 degrés sud en latitude et 67.5 degrés est en longitude, soit à environ 515 km au nord-est de Rodrigues. Il se déplace vers le sud-sud-ouest à environ 12 km/h.",
+  "info": "Durant la nuit, BERTRAND s'est affaibli en un cyclone tropical et à 04h00 ce matin, il était centré à environ 435 km à l'est-nord-est de Rodrigues, soit en latitude 19.0 degrés sud et longitude 67.5 degrés est. Il se déplace dans une direction du sud à une vitesse accélérée d'environ 20 km/h.",
   "marees": {
     "hautes": [
       {
-        "time": "04h44",
+        "time": "15h43",
         "demain": false
       },
       {
-        "time": "15h43",
-        "demain": false
+        "time": "05h35",
+        "demain": true
       }
     ],
     "basses": [
       {
-        "time": "22h00",
+        "time": "09h59",
         "demain": false
       },
       {
-        "time": "09h59",
-        "demain": true
+        "time": "22h53",
+        "demain": false
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
   },
   "soleil": {
     "lever": "05h24",
-    "coucher": "18h44"
+    "coucher": "18h45"
   },
-  "pression_hpa": 1010,
+  "pression_hpa": null,
   "a_jour": true,
   "en": {
     "emis": {
-      "heure": "16h30",
-      "date": "Monday 14 December 2026",
-      "texte": "Weather news for Mauritius issued at 16h30 on Monday 14 December 2026."
+      "heure": "04h30",
+      "date": "Tuesday 15 December 2026",
+      "texte": "Weather news for Mauritius issued at 04h30 on Tuesday 15 December 2026."
     },
     "bandeaux": [],
     "alertes": [
@@ -90,8 +99,8 @@
       {
         "niveau": "info",
         "icone": "🌀",
-        "titre": "Cyclone Bertrand being monitored",
-        "texte": "At 16h00, intense tropical cyclone \"BERTRAND\" was centred around the point 17.2 degrees South in latitude and 67.5 degrees East in longitude, that is about 515 km to the Northeast of Rodrigues."
+        "titre": "Tropical system being monitored",
+        "texte": "During the night, BERTRAND has weakened into a tropical cyclone and at 04h00 this morning it was centred at around 435 km to the East-Northeast of Rodrigues, that is 19.0 degrees South in latitude and 67.5 degrees East in longitude."
       }
     ],
     "ciel": {
@@ -102,26 +111,27 @@
       "A light airstream is flowing over our region."
     ],
     "previsions": [
-      "Mainly fair tonight and tomorrow morning.",
-      "The minimum temperature will be between 19 and 21 degrees Celsius over the central plateau and between 23 and 25 degrees Celsius over the coastal regions.",
-      "Temporary cloud developments are expected in the afternoon to the West, Northwest and over part of the central plateau with the few localised showers.",
-      "Partly cloudy elsewhere.",
-      "The maximum temperature will be between 27 and 29 degrees Celsius over the central plateau and between 31 and 34 degrees Celsius over the coastal regions.",
-      "The wind will blow from the Southeast at about 15 km/h.",
-      "Sea rough beyond the reefs with swells of the order of 2 metres 50.",
+      "Fair weather this morning.",
+      "Temporary cloud developments are expected in the afternoon to the Northwest and over part of the central plateau with a few localised showers.",
+      "Elsewhere the sky will be mainly partly cloudy.",
+      "The maximum temperature will be slightly above the mean and will be between 27 and 29 degrees Celsius over the central plateau and between 31 and 34 degrees Celsius over the coastal regions.",
+      "Partly cloudy to cloudy at times during the night with a few occasional showers to the East, South and over the highgrounds.",
+      "The minimum temperature will be between 20 and 22 degrees Celsius over the central plateau and between 24 and 26 degrees Celsius over the coastal regions.",
+      "Wind light and variable early this morning, blowing from the Southeast at 10 to 20 km/h during the day.",
+      "Sea rough beyond the reefs with Easterly swells of the order of 2 metres 50.",
       "Ventures in the open sea are not advised."
     ],
     "vent": {
-      "texte": "",
-      "direction": null,
-      "kmh": null,
-      "noeuds": null
+      "texte": "Wind light and variable early this morning, blowing from the Southeast at 10 to 20 km/h during the day.",
+      "direction": "SE",
+      "kmh": 20,
+      "noeuds": 11
     },
     "mer": [
-      "Sea rough beyond the reefs with swells of the order of 2 metres 50.",
+      "Sea rough beyond the reefs with Easterly swells of the order of 2 metres 50.",
       "Ventures in the open sea are not advised."
     ],
-    "info": "At 16h00, intense tropical cyclone \"BERTRAND\" was centred around the point 17.2 degrees South in latitude and 67.5 degrees East in longitude, that is about 515 km to the Northeast of Rodrigues. It is moving towards the South-Southwest at about 12 km/h.",
+    "info": "During the night, BERTRAND has weakened into a tropical cyclone and at 04h00 this morning it was centred at around 435 km to the East-Northeast of Rodrigues, that is 19.0 degrees South in latitude and 67.5 degrees East in longitude. It is moving in a Southerly direction at an accelerated speed of around 20 km/h.",
     "a_jour": true
   }
 }

@@ -160,7 +160,7 @@ function heroBlock() {
     <div style="margin-top:8px;color:#fff">${stampCurrent(c)}</div>
     <div class="dir">${arrowSVG(c.dir, 64, '#fff')}<div class="t">${dirLabel(c.dir)} · ${Math.round(c.dir)}°</div></div>
     <div class="facts">
-      <div><small>Direction</small><b style="font-size:13px">${dirLong(c.dir)}</b></div>
+      <div><small>${T('Soleil', 'Sun')}</small><b style="font-size:13px">${fmtTime(s.days[0].sunrise)} → ${fmtTime(s.days[0].sunset)}</b></div>
       <div><small>${T('Aile', 'Kite')}</small><b>${kiteSize(c.kn)}</b></div>
       <div><small>${T('Météo', 'Weather')}</small><b>${wx(c.code)[1]} ${Math.round(c.temp)}°</b></div>
     </div>
@@ -171,7 +171,7 @@ function heroBlock() {
 function hoursBlock() {
   const s = S(), d = s.days[0], now = nowMU();
   const hrs = d.hours.filter(h => +h.time.slice(11, 13) >= 6 && +h.time.slice(11, 13) <= 19);
-  return `<section><h2>${T('Heure par heure', 'Hour by hour')} ${stampFetch(s.fetchedAt)}</h2>
+  return `<section><h2>${T("Aujourd'hui, heure par heure", 'Today, hour by hour')} <small>${T('vent, et rafales en petit', 'wind, gusts below')} (${KN})</small></h2>
     <div class="card"><div class="hours">${hrs.map(h => `
       <div class="h ${h.time.startsWith(now) ? 'now' : ''}">
         <div class="t">${h.time.slice(11, 13)}h</div>
@@ -180,14 +180,11 @@ function hoursBlock() {
         <div class="b" style="background:${windColor(h.kn)}"></div></div>`).join('')}</div></div></section>`;
 }
 
-function tideBlock(s, compact) {
-  const d = s.days[0];
-  const hi = s.nextTides.find(t => t.type === 'high'), lo = s.nextTides.find(t => t.type === 'low');
-  const list = compact ? s.nextTides.slice(0, 4) : [hi, lo].filter(Boolean);
-  return `<div class="card">
-    ${tideCurveSVG(d, { h: compact ? 80 : 90, stroke: '#2bb5c9', fill: 'rgba(43,181,201,.15)', text: '#1d1b2e' })}
-    <div class="tides">${list.map(t => `<div style="background:${t.type === 'high' ? '#e6f7fa' : '#fff1e8'}"><small>${t.type === 'high' ? T('▲ Marée haute', '▲ High tide') : T('▼ Marée basse', '▼ Low tide')}${t.time.slice(0, 10) !== nowMU().slice(0, 10) ? T(' · demain', ' · tomorrow') : ''}</small><b>${fmtTime(t.time)}</b><span class="muted">${t.h.toFixed(2)} m</span></div>`).join('')}</div>
-  </div>`;
+function tideBlock() {
+  const t = upcomingTides(S(), MMS);
+  return `<section><h2>${T('Prochaines marées', 'Next tides')} <small>${t.label}</small></h2><div class="card">
+    <div class="tides" style="margin-top:0">${t.list.map(x => `<div style="background:${x.type === 'high' ? '#e6f7fa' : '#fff1e8'}"><small>${x.type === 'high' ? T('▲ Marée haute', '▲ High tide') : T('▼ Marée basse', '▼ Low tide')}${x.time.slice(0, 10) !== nowMU().slice(0, 10) ? T(' · demain', ' · tomorrow') : ''}</small><b>${fmtTime(x.time)}</b></div>`).join('')}</div>
+  </div></section>`;
 }
 
 function weekRows(days) {
@@ -200,34 +197,27 @@ function weekRows(days) {
     <div class="n">${Math.round(d.knAvg)} ${KN}<small>${T('raf.', 'gust')} ${Math.round(d.gustMax)}</small></div></div>`).join('');
 }
 
-function cycloneBlock(full) {
+function cycloneBlock() {
   let html;
   if (CYC === null) html = `<div class="alert" style="background:#fff4d6"><span style="font-size:26px">⚠️</span><div><b>${T('Info cyclone indisponible', 'Cyclone info unavailable')}</b><div class="muted">${T('Consultez Météo Maurice', 'Check Mauritius Met Services')}</div></div></div>`;
   else if (!CYC.length) html = `<div class="alert" style="background:#e7f8ec"><span style="font-size:26px">🟢</span><div><b>${T('Pas de cyclone signalé par GDACS', 'No cyclone reported by GDACS')}</b><div class="muted">${T("Sud-ouest de l'océan Indien", 'South-West Indian Ocean')}</div></div></div>`;
   else html = CYC.map(c => `<div class="alert" style="background:${c.level === 'Red' ? '#ffe1e1' : '#fff0e0'};margin-bottom:8px"><span style="font-size:26px">🌀</span><div><b>${c.name}</b><div class="muted">${c.dist.toLocaleString(LANG)} km ${T('de Maurice', 'from Mauritius')} · ${T('alerte', 'alert')} ${c.level}</div></div></div>`).join('');
-  const M = mmsLocal(MMS);
-  const mc = M && (M.alertes || []).find(x => x.icone === '🌀');
-  if (mc) html = `<div class="alert" style="background:#e0f2fe;margin-bottom:8px"><span style="font-size:26px">🌀</span><div><b>${mc.titre}</b><div class="muted">${T('Selon Météo Maurice', 'According to Mauritius Met Services')}</div></div></div>` + (CYC && CYC.length ? html : '');
-  const mmsInfo = full && M && M.info ? `<div class="card muted" style="margin-top:10px">📡 ${M.info}</div>` : '';
-  return `<section><h2>${T('Cyclones', 'Cyclones')}</h2>${html}${mmsInfo}${full ? `<a class="btn" href="${LINKS.mmsCyclone}" target="_blank">${T('Bulletin officiel Météo Maurice', 'Official Mauritius Met bulletin')} ↗</a>` : ''}</section>`;
+  const M = mmsLocal(MMS), mc = mmsCyclone(MMS);
+  if (mc) html = `<div class="alert" style="background:#e0f2fe;margin-bottom:8px"><span style="font-size:26px">🌀</span><div><b>${mc.titre}</b><div class="muted">${T('Selon Météo Maurice', 'According to Mauritius Met Services')}${mc.texte || M.info ? ' · ' + (mc.texte || M.info) : ''}</div></div></div>` + (CYC && CYC.length ? html : '');
+  return `<section><h2>${T('Cyclones', 'Cyclones')}</h2>${html}<a class="btn" href="${LINKS.mmsCyclone}" target="_blank">${T('Bulletin officiel Météo Maurice', 'Official Mauritius Met bulletin')} ↗</a></section>`;
 }
 
 const mapBlock = () => `<section><h2>${T("Le vent sur l'île", 'Wind across the island')} ${stampFetch(Date.now(), T('Données', 'Data'))}</h2>
   <div class="card">${mapSVG(DATA, { selected: spot, land: '#ffe3d3', stroke: '#ffc4a6', reef: '#9fe3e8', sea: '#eef9fb' })}</div></section>`;
 
 function home() {
-  const s = S();
   return `<div class="cols">
     <div>
-      ${MMS ? `<div class="pad">${mmsBanner(MMS, { compact: true })}</div>` : ''}
+      ${MMS ? `<div class="pad">${mmsBanner(MMS, { compact: true, facts: false })}</div>` : ''}
       ${heroBlock()}
-      <div class="desk">${mapBlock()}</div>
     </div>
     <div>
-      ${hoursBlock()}
-      <section><h2>${T('Marée', 'Tide')} <small>${T('estimation modèle · officiel dans le bandeau', 'model estimate · official in banner')}</small></h2>${tideBlock(s)}</section>
-      <section><h2>${T('Les 6 prochains jours', 'Next 6 days')}</h2><div class="card">${weekRows(s.days.slice(1))}</div></section>
-      ${cycloneBlock(false)}
+      ${tideBlock()}
     </div></div>`;
 }
 
@@ -235,8 +225,9 @@ function week() {
   const s = S();
   return `<div class="cols"><div>
     <section><h2>${T('7 jours', '7 days')} · ${s.name} ${stampFetch(s.fetchedAt)}</h2>
-    <div class="card">${weekRows(s.days)}</div></section></div>
-    <div><section><h2>${T('Comparer les spots', 'Compare spots')} <small>${T('moyenne 8h–17h', 'average 8am–5pm')}</small></h2><div class="card">
+    <div class="card">${weekRows(s.days)}</div>
+    <p class="muted" style="margin:10px 4px 0">${T('Prévisions indicatives : de moins en moins sûres après 2 à 3 jours.', 'Indicative forecast: less and less certain beyond 2 to 3 days.')}</p></section></div>
+    <div>${hoursBlock()}<section><h2>${T('Comparer les spots', 'Compare spots')} <small>${T('moyenne 8h–17h', 'average 8am–5pm')}</small></h2><div class="card">
       ${DATA.map(x => `<div class="wk"><div class="d" style="width:110px">${x.name}</div>
         ${x.days.slice(0, 7).map(d => `<div style="flex:1;text-align:center"><div class="muted" style="font-size:10px">${dayName(d.date).slice(0, 2)}</div>
           <div style="margin:3px auto;width:28px;height:28px;border-radius:8px;background:${windColor(d.knAvg)};color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center">${Math.round(d.knAvg)}</div></div>`).join('')}</div>`).join('')}
@@ -253,14 +244,15 @@ function map() {
 }
 
 function sea() {
-  const tides = DATA.map(s => `<section><h2>${s.name} <small>${T('houle', 'swell')} ${s.current.wave?.toFixed(1) ?? '—'} m</small></h2>${tideBlock(s, true)}</section>`).join('');
-  return `<div class="cols"><div>${MMS ? `<div class="pad">${mmsBanner(MMS, { compact: true })}</div>` : ''}${cycloneBlock(true)}</div><div>${tides}</div></div>`;
+  return `<div class="cols"><div>${tideBlock()}
+    <section><h2>${T('Houle actuelle', 'Current swell')}</h2><div class="card">${DATA.map(s => `<div class="wk"><div style="flex:1;font-weight:700">${s.name}</div><div class="n">${s.current.wave?.toFixed(1) ?? '—'} m</div></div>`).join('')}</div></section></div>
+    <div>${cycloneBlock()}</div></div>`;
 }
 
 function render(keep) {
   const y = window.scrollY;
   document.getElementById('side').innerHTML = sidebar();
-  document.getElementById('spots').innerHTML = view === 'map' ? '' : DATA.map(x =>
+  document.getElementById('spots').innerHTML = view === 'map' || view === 'sea' ? '' : DATA.map(x =>
     `<button data-spot="${x.id}" class="${x.id === spot ? 'on' : ''}">${x.name} · ${Math.round(x.current.kn)} ${KN}</button>`).join('');
   document.getElementById('ttl').textContent = TITLES[view];
   document.getElementById('app').innerHTML = { home, week, map, sea }[view]();
@@ -276,7 +268,7 @@ async function load(keep) {
     [DATA, CYC, MMS] = await Promise.all([loadForecast(), loadCyclones(), loadMMS()]);
     const M = mmsLocal(MMS);
     document.getElementById('appname').textContent = '🌬️ Wind Forecast Mauritius' + (M && M.ciel ? ' · ' + M.ciel.emoji : '');
-    document.getElementById('foot').innerHTML = `${T('Actualisation auto toutes les 5 min · dernière à', 'Auto-refresh every 5 min · last at')} ${hhmm(DATA[0].fetchedAt)}<br>Open-Meteo · iWind · Holfuy · ${T('Météo Maurice', 'Mauritius Met Services')} · GDACS`;
+    document.getElementById('foot').innerHTML = `${T('Actualisation auto toutes les 5 min · dernière à', 'Auto-refresh every 5 min · last at')} ${hhmm(DATA[0].fetchedAt)}<br>Open-Meteo · iWind · Holfuy · Windguru · ${T('Météo Maurice', 'Mauritius Met Services')} · GDACS`;
     render(keep);
   } catch (e) { if (!DATA) document.getElementById('app').innerHTML = `<div class="loading">${T('Connexion impossible', 'Connection failed')} (${e.message})</div>`; }
 }

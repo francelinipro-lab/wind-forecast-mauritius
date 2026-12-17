@@ -458,6 +458,38 @@ function mmsLocal(mms) {
   if (!mms) return null;
   return EN && mms.en ? { ...mms, ...mms.en, marees: mms.marees, soleil: mms.soleil, recupere_le: mms.recupere_le } : mms;
 }
+/* Marées officielles à venir, datées. Dans chaque liste les heures se suivent : une heure
+   plus petite que la précédente (ou que l'heure du bulletin) est donc le lendemain. */
+function officialNextTides(mms) {
+  if (!mms || !mms.marees || !mms.emis) return [];
+  const m = (mms.emis.date || '').match(/(\d{1,2})\s+(\S+)\s+(\d{4})/);
+  const mo = m ? ['janv', 'févr', 'mars', 'avr', 'mai', 'juin', 'juil', 'août', 'sept', 'oct', 'nov', 'déc'].findIndex(x => m[2].toLowerCase().startsWith(x)) : -1;
+  if (mo < 0) return [];
+  const walk = (list, type) => {
+    let prev = mms.emis.heure, add = 0;
+    return (list || []).map(t => {
+      if (t.time < prev) add++;
+      prev = t.time;
+      const day = new Date(Date.UTC(+m[3], mo, +m[1] + add)).toISOString().slice(0, 10);
+      return { type, time: day + 'T' + t.time.replace('h', ':') };
+    });
+  };
+  const now = new Date(Date.now() + 4 * 3600e3).toISOString().slice(0, 16); // Maurice = UTC+4
+  return [...walk(mms.marees.hautes, 'high'), ...walk(mms.marees.basses, 'low')]
+    .filter(t => t.time >= now).sort((a, b) => a.time.localeCompare(b.time));
+}
+/* Une seule source affichée : l'officielle, sinon l'estimation du modèle */
+function upcomingTides(spot, mms) {
+  const off = officialNextTides(mms);
+  return off.length ? { official: true, list: off, label: T('Météo Maurice, Port-Louis', 'Mauritius Met Services, Port Louis') }
+                    : { official: false, list: spot.nextTides.slice(0, 4), label: T('estimation, à 1 h près', 'estimate, within 1 h') };
+}
+
+/* Cyclone : ce que dit Météo Maurice passe avant GDACS */
+function mmsCyclone(mms) {
+  const M = mmsLocal(mms);
+  return M ? (M.alertes || []).find(x => x.icone === '🌀') || null : null;
+}
 function mmsBanner(mms, opts = {}) {
   mms = mmsLocal(mms);
   if (!mms) return '';
@@ -505,7 +537,7 @@ function mmsBanner(mms, opts = {}) {
       </div>
     </div>
     ${chips ? `<div class="mms-chips">${chips}</div>` : ''}
-    ${facts ? `<div class="mms-facts">${facts}</div>` : ''}
+    ${facts && opts.facts !== false ? `<div class="mms-facts">${facts}</div>` : ''}
     ${details ? `<details><summary>${T('Lire le détail du bulletin', 'Read the full bulletin')}</summary><ul>${details}</ul>
       <div class="mms-sub" style="margin-top:8px">${T('Marées officielles : Port-Louis (référence Météo Maurice).', 'Official tides: Port Louis (Mauritius Met Services reference).')} <a href="${EN ? LINKS.mmsBulletinEn : LINKS.mmsBulletin}" target="_blank">${T('Bulletin complet', 'Full bulletin')} ↗</a></div></details>` : ''}
   </div>`;

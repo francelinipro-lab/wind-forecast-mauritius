@@ -113,5 +113,6 @@
     ],
     "info": "",
     "a_jour": true
-  }
+  },
+  "erreur": "17/12 05h00 : <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1129)>"
 }

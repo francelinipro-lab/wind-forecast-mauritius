@@ -1,10 +1,10 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-16T17:00+04:00",
+  "recupere_le": "2026-12-17T17:00+04:00",
   "emis": {
     "heure": "16h30",
-    "date": "mercredi 16 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 16h30 mercredi 16 décembre 2026."
+    "date": "jeudi 17 décembre 2026",
+    "texte": "Communiqué de la météo pour Maurice émis à 16h30 jeudi 17 décembre 2026."
   },
   "bandeaux": [],
   "alertes": [
@@ -20,59 +20,58 @@
     "label": "Averses"
   },
   "situation": [
-    "Un courant d'air léger circule sur notre région."
+    "Des nuages venant du sud-est influenceront le temps local à partir de demain matin."
   ],
   "previsions": [
-    "Après quelques averses localisées dans la soirée au nord-ouest de l'île, le temps sera essentiellement beau durant la nuit.",
-    "La température minimale sera entre 20 et 22 degrés Celsius sur le plateau central et entre 24 et 26 degrés Celsius dans les régions côtières.",
-    "Mi-couvert demain matin avec quelques averses occasionnelles à l'est, au sud et sur le plateau central.",
-    "Des développements nuageux temporaires sont attendus dans l'après-midi à l'ouest, au nord-ouest et sur une partie du plateau central avec quelques averses localisées.",
-    "Beau temps ailleurs.",
-    "La température maximale sera entre 26 et 29 degrés Celsius sur le plateau central et entre 30 et 33 degrés Celsius dans les régions côtières.",
-    "Le vent soufflera du sud-est à environ 15 km/h, se renforçant légèrement au cours de la journée de demain.",
-    "Mer forte au-delà des récifs avec des houles du secteur est de l'ordre de 2 mètres 50.",
+    "Beau temps durant la nuit.",
+    "La température minimale sera entre 20 et 22 degrés Celsius sur le plateau central et entre 24 et 26 degrés Celsius sur les régions côtières.",
+    "Périodes nuageuses demain matin avec des averses surtout à au sud, à l'est et sur les hauteurs.",
+    "Essentiellement beau dans l'après-midi.",
+    "La température maximale sera entre 26 et 29 degrés Celsius sur le plateau central et entre 30 et 33 degrés Celsius sur les régions côtières.",
+    "Le vent soufflera du sud-est de 10 à 20 km/h.",
+    "Mer forte au-delà des récifs avec des houles de l'ordre de 2 mètres 50.",
     "Les sorties en haute mer sont déconseillées."
   ],
   "vent": null,
   "mer": [
-    "Mer forte au-delà des récifs avec des houles du secteur est de l'ordre de 2 mètres 50.",
+    "Mer forte au-delà des récifs avec des houles de l'ordre de 2 mètres 50.",
     "Les sorties en haute mer sont déconseillées."
   ],
   "info": "",
   "marees": {
     "hautes": [
       {
-        "time": "06h38",
+        "time": "18h48",
         "demain": false
       },
       {
-        "time": "18h48",
-        "demain": false
+        "time": "07h42",
+        "demain": true
       }
     ],
     "basses": [
       {
-        "time": "00h10",
+        "time": "01h29",
         "demain": false
       },
       {
-        "time": "13h30",
+        "time": "14h48",
         "demain": false
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
   },
   "soleil": {
-    "lever": "05h25",
-    "coucher": "18h45"
+    "lever": "05h26",
+    "coucher": "18h46"
   },
   "pression_hpa": 1013,
   "a_jour": true,
   "en": {
     "emis": {
       "heure": "16h30",
-      "date": "Wednesday 16 December 2026",
-      "texte": "Weather news for Mauritius issued at 16h30 on Wednesday 16 December 2026."
+      "date": "Thursday 17 December 2026",
+      "texte": "Weather news for Mauritius issued at 16h30 on Thursday 17 December 2026."
     },
     "bandeaux": [],
     "alertes": [
@@ -88,31 +87,29 @@
       "label": "Showers"
     },
     "situation": [
-      "A light airstream is flowing over our region."
+      "Clouds coming from the Southeast will influence the local weather as from tomorrow morning."
     ],
     "previsions": [
-      "After a few localised showers in the evening to the North-west of the island, the weather will be mainly fair tonight.",
+      "Fair weather during the night.",
       "The minimum temperature will be between 20 and 22 degrees Celsius over the central plateau and between 24 and 26 degrees Celsius over the coastal regions.",
-      "Partly cloudy tomorrow morning with few occasional showers to the East, to the South and over the central plateau.",
-      "Temporary clouds development are expected in the afternoon to the West, to the Northwest and over part of the central plateau with few localised showers.",
-      "Fair weather elsewhere.",
+      "Cloudy periods tomorrow morning with showers mainly to the South, to the East and over the highgrounds.",
+      "Mainly fair in the afternoon.",
       "The maximum temperature will be between 26 and 29 degrees Celsius over the central plateau and between 30 and 33 degrees Celsius over the coastal regions.",
-      "Wind will blow from the Southeast at about 15 km/h, strengthening slightly tomorrow during the day.",
-      "Sea rough beyond the reefs with Easterly swells of the order of 2 metres 50.",
+      "The wind will blow from the Southeast 10 to 20 km/h.",
+      "Sea rough beyond the reefs with swells of the order of 2 metres 50.",
       "Ventures in the open sea are not advised."
     ],
     "vent": {
-      "texte": "Wind will blow from the Southeast at about 15 km/h, strengthening slightly tomorrow during the day.",
-      "direction": "SE",
-      "kmh": 15,
-      "noeuds": 8
+      "texte": "",
+      "direction": null,
+      "kmh": null,
+      "noeuds": null
     },
     "mer": [
-      "Sea rough beyond the reefs with Easterly swells of the order of 2 metres 50.",
+      "Sea rough beyond the reefs with swells of the order of 2 metres 50.",
       "Ventures in the open sea are not advised."
     ],
     "info": "",
     "a_jour": true
-  },
-  "erreur": "17/12 05h00 : <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1129)>"
+  }
 }

@@ -1,10 +1,10 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-17T17:00+04:00",
+  "recupere_le": "2026-12-18T05:00+04:00",
   "emis": {
-    "heure": "16h30",
-    "date": "jeudi 17 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 16h30 jeudi 17 décembre 2026."
+    "heure": "04h30",
+    "date": "vendredi 18 décembre 2026",
+    "texte": "Communiqué de la météo pour Maurice émis à 04h30 vendredi 18 décembre 2026."
   },
   "bandeaux": [],
   "alertes": [
@@ -12,7 +12,13 @@
       "niveau": "orange",
       "icone": "⛔",
       "titre": "Sorties en mer déconseillées",
-      "texte": "Les sorties en haute mer sont déconseillées."
+      "texte": "Les sorties en haute mer de même que dans les lagons du sud sont déconseillées."
+    },
+    {
+      "niveau": "orange",
+      "icone": "🌊",
+      "titre": "Houle de 3 m",
+      "texte": "Mer forte au-delà des récifs avec des houles du secteur sud de l'ordre de 3 mètres."
     }
   ],
   "ciel": {
@@ -20,43 +26,44 @@
     "label": "Averses"
   },
   "situation": [
-    "Des nuages venant du sud-est influenceront le temps local à partir de demain matin."
+    "Des nuages venant du sud-est influenceront le temps local par moments."
   ],
   "previsions": [
-    "Beau temps durant la nuit.",
-    "La température minimale sera entre 20 et 22 degrés Celsius sur le plateau central et entre 24 et 26 degrés Celsius sur les régions côtières.",
-    "Périodes nuageuses demain matin avec des averses surtout à au sud, à l'est et sur les hauteurs.",
-    "Essentiellement beau dans l'après-midi.",
+    "Périodes nuageuses ce matin et dans l'après-midi avec des averses principalement au sud, à l'est et sur les hauteurs.",
     "La température maximale sera entre 26 et 29 degrés Celsius sur le plateau central et entre 30 et 33 degrés Celsius sur les régions côtières.",
-    "Le vent soufflera du sud-est de 10 à 20 km/h.",
-    "Mer forte au-delà des récifs avec des houles de l'ordre de 2 mètres 50.",
-    "Les sorties en haute mer sont déconseillées."
+    "Il fera essentiellement beau durant la nuit.",
+    "La température minimale sera entre 20 et 22 degrés Celsius sur le plateau central et entre 24 et 26 degrés Celsius sur les régions côtières.",
+    "Le vent soufflera du sud-est d'environ 20 km/h.",
+    "Mer forte au-delà des récifs avec des houles du secteur sud de l'ordre de 3 mètres.",
+    "Les sorties en haute mer de même que dans les lagons du sud sont déconseillées.",
+    "L'état de la mer dans le lagon du sud s'améliorera durant la nuit."
   ],
   "vent": null,
   "mer": [
-    "Mer forte au-delà des récifs avec des houles de l'ordre de 2 mètres 50.",
-    "Les sorties en haute mer sont déconseillées."
+    "Mer forte au-delà des récifs avec des houles du secteur sud de l'ordre de 3 mètres.",
+    "Les sorties en haute mer de même que dans les lagons du sud sont déconseillées.",
+    "L'état de la mer dans le lagon du sud s'améliorera durant la nuit."
   ],
   "info": "",
   "marees": {
     "hautes": [
       {
-        "time": "18h48",
+        "time": "07h42",
         "demain": false
       },
       {
-        "time": "07h42",
-        "demain": true
+        "time": "20h59",
+        "demain": false
       }
     ],
     "basses": [
       {
-        "time": "01h29",
+        "time": "14h48",
         "demain": false
       },
       {
-        "time": "14h48",
-        "demain": false
+        "time": "02h39",
+        "demain": true
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
@@ -65,13 +72,13 @@
     "lever": "05h26",
     "coucher": "18h46"
   },
-  "pression_hpa": 1013,
+  "pression_hpa": 1014,
   "a_jour": true,
   "en": {
     "emis": {
-      "heure": "16h30",
-      "date": "Thursday 17 December 2026",
-      "texte": "Weather news for Mauritius issued at 16h30 on Thursday 17 December 2026."
+      "heure": "04h30",
+      "date": "Friday 18 December 2026",
+      "texte": "Weather news for Mauritius issued at 04h30 on Friday 18 December 2026."
     },
     "bandeaux": [],
     "alertes": [
@@ -79,7 +86,13 @@
         "niveau": "orange",
         "icone": "⛔",
         "titre": "Sea ventures not advised",
-        "texte": "Ventures in the open sea are not advised."
+        "texte": "Ventures in the open sea as well as in the southern lagoon are not advised."
+      },
+      {
+        "niveau": "orange",
+        "icone": "🌊",
+        "titre": "3 m swell",
+        "texte": "Sea rough beyond the reefs with swells from the southern sector of the order of 3 metres."
       }
     ],
     "ciel": {
@@ -87,17 +100,17 @@
       "label": "Showers"
     },
     "situation": [
-      "Clouds coming from the Southeast will influence the local weather as from tomorrow morning."
+      "Clouds coming from the Southeast will influence the local weather at times."
     ],
     "previsions": [
-      "Fair weather during the night.",
-      "The minimum temperature will be between 20 and 22 degrees Celsius over the central plateau and between 24 and 26 degrees Celsius over the coastal regions.",
-      "Cloudy periods tomorrow morning with showers mainly to the South, to the East and over the highgrounds.",
-      "Mainly fair in the afternoon.",
+      "Cloudy periods this morning and in the afternoon with showers mainly to the South, to the East and over the highgrounds.",
       "The maximum temperature will be between 26 and 29 degrees Celsius over the central plateau and between 30 and 33 degrees Celsius over the coastal regions.",
-      "The wind will blow from the Southeast 10 to 20 km/h.",
-      "Sea rough beyond the reefs with swells of the order of 2 metres 50.",
-      "Ventures in the open sea are not advised."
+      "Mainly fair tonight.",
+      "The minimum temperature will be between 20 and 22 degrees Celsius over the central plateau and between 24 and 26 degrees Celsius over the coastal regions.",
+      "The wind will blow from the Southeast 20 km/h.",
+      "Sea rough beyond the reefs with swells from the southern sector of the order of 3 metres.",
+      "Ventures in the open sea as well as in the southern lagoon are not advised.",
+      "The state of the southern lagoon will improve gradually tonight."
     ],
     "vent": {
       "texte": "",
@@ -106,8 +119,8 @@
       "noeuds": null
     },
     "mer": [
-      "Sea rough beyond the reefs with swells of the order of 2 metres 50.",
-      "Ventures in the open sea are not advised."
+      "Sea rough beyond the reefs with swells from the southern sector of the order of 3 metres.",
+      "Ventures in the open sea as well as in the southern lagoon are not advised."
     ],
     "info": "",
     "a_jour": true

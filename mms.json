@@ -1,10 +1,10 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-20T05:00+04:00",
+  "recupere_le": "2026-12-20T17:00+04:00",
   "emis": {
-    "heure": "04h30",
+    "heure": "16h30",
     "date": "dimanche 20 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 04h30 dimanche 20 décembre 2026."
+    "texte": "Communiqué de la météo pour Maurice émis à 16h30 dimanche 20 décembre 2026."
   },
   "bandeaux": [],
   "alertes": [],
@@ -13,26 +13,18 @@
     "label": "Averses"
   },
   "situation": [
-    "Quelques nuages venant de l'est-sud-est influenceront le temps local au cours de la journée."
+    "Un courant d'air léger et chaud circule sur la région."
   ],
   "previsions": [
-    "Essentiellement beau tôt ce matin.",
-    "Mi-couvert devenant parfois nuageux avec des averses surtout sur à l'est, au sud et sur les hauteurs au cours de la journée.",
-    "La température maximale sera légèrement supérieure à la moyenne et sera entre 27 et 29 degrés Celsius sur le plateau central et entre 31 et 34 degrés Celsius sur les régions côtières.",
-    "Il fera essentiellement beau cette nuit.",
+    "Mi-couvert devenant parfois nuageux cette nuit et demain matin avec des averses occasionnelles principalement sur les hauteurs.",
     "La température minimale sera entre 20 et 22 degrés Celsius sur le plateau central et entre 24 et 26 degrés Celsius sur les régions côtières.",
-    "Vent léger et variable tôt ce matin et soufflera du sud-est à environ 15 km/h au cours de la journée.",
+    "Des développements nuageux temporaires sont attendus dans l'après-midi au sud, sud-est et sur le plateau central avec des averses localisées.",
+    "Mi-couvert ailleurs.",
+    "La température maximale sera supérieure à la moyenne et sera entre 28 et 30 degrés Celsius sur le plateau central et entre 32 et 35 degrés Celsius sur les régions côtières.",
+    "Le vent sera variable durant la nuit et soufflera du secteur nord à environ 15 km/h demain au cours de la journée.",
     "Mer agitée au-delà des récifs avec des vagues de l'ordre de 2 mètres."
   ],
-  "vent": {
-    "texte": "Vent léger et variable tôt ce matin et soufflera du sud-est à environ 15 km/h au cours de la journée.",
-    "direction": "SE",
-    "deg": 135,
-    "kmh": 15,
-    "noeuds": 8,
-    "rafales_kmh": null,
-    "rafales_noeuds": null
-  },
+  "vent": null,
   "mer": [
     "Mer agitée au-delà des récifs avec des vagues de l'ordre de 2 mètres."
   ],
@@ -40,22 +32,22 @@
   "marees": {
     "hautes": [
       {
-        "time": "09h29",
+        "time": "23h16",
         "demain": false
       },
       {
-        "time": "23h16",
-        "demain": false
+        "time": "10h17",
+        "demain": true
       }
     ],
     "basses": [
       {
-        "time": "16h30",
+        "time": "04h40",
         "demain": false
       },
       {
-        "time": "04h40",
-        "demain": true
+        "time": "17h15",
+        "demain": false
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
@@ -64,13 +56,13 @@
     "lever": "05h27",
     "coucher": "18h47"
   },
-  "pression_hpa": 1013,
+  "pression_hpa": 1011,
   "a_jour": true,
   "en": {
     "emis": {
-      "heure": "04h30",
+      "heure": "16h30",
       "date": "Sunday 20 December 2026",
-      "texte": "Weather news for Mauritius issued at 04h30 on Sunday 20 December 2026."
+      "texte": "Weather news for Mauritius issued at 16h30 on Sunday 20 December 2026."
     },
     "bandeaux": [],
     "alertes": [],
@@ -79,22 +71,22 @@
       "label": "Showers"
     },
     "situation": [
-      "Few clouds coming from the East-Southeast will influence the local weather during the day."
+      "A light and warm airstream is flowing over our region."
     ],
     "previsions": [
-      "Mainly fair early this morning.",
-      "Partly cloudy to cloudy at times with showers mainly to the East, to the South and over the highgrounds during the day.",
-      "The maximum temperature will be slightly above the mean and will be between 27 and 29 degrees Celsius over the central plateau and between 31 and 34 degrees Celsius over the coastal regions.",
-      "The weather will be mainly fair tonight.",
+      "Partly cloudy becoming cloudy at times tonight and tomorrow morning with occasional showers mainly over the highgrounds.",
       "The minimum temperature will be between 20 and 22 degrees Celsius over the central plateau and between 24 and 26 degrees Celsius over the coastal regions.",
-      "Wind light and variable early this morning and will blow from the Southeast at about 15 km/h during the day.",
+      "Temporary cloud developments are expected in the afternoon to the South, Southeast and over the central plateau with localised showers.",
+      "Partly cloudy elsewhere.",
+      "The maximum temperature will be above the mean and will be between 28 and 30 degrees Celsius over the central plateau and between 32 and 35 degrees Celsius over the coastal regions.",
+      "The wind will be variable during the night and will blow from the Northern sector at about 15 km/h tomorrow during the day.",
       "Sea moderate beyond the reefs waves of the order of 2 metres."
     ],
     "vent": {
-      "texte": "Wind light and variable early this morning and will blow from the Southeast at about 15 km/h during the day.",
-      "direction": "SE",
-      "kmh": 15,
-      "noeuds": 8
+      "texte": "",
+      "direction": null,
+      "kmh": null,
+      "noeuds": null
     },
     "mer": [
       "Sea moderate beyond the reefs waves of the order of 2 metres."

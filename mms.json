@@ -1,10 +1,10 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-20T17:00+04:00",
+  "recupere_le": "2026-12-21T05:00+04:00",
   "emis": {
-    "heure": "16h30",
-    "date": "dimanche 20 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 16h30 dimanche 20 décembre 2026."
+    "heure": "04h30",
+    "date": "lundi 21 décembre 2026",
+    "texte": "Communiqué de la météo pour Maurice émis à 04h30 lundi 21 décembre 2026."
   },
   "bandeaux": [],
   "alertes": [],
@@ -13,30 +13,39 @@
     "label": "Averses"
   },
   "situation": [
-    "Un courant d'air léger et chaud circule sur la région."
+    "Un courant d'air léger, humide et chaud circule sur notre région."
   ],
   "previsions": [
-    "Mi-couvert devenant parfois nuageux cette nuit et demain matin avec des averses occasionnelles principalement sur les hauteurs.",
-    "La température minimale sera entre 20 et 22 degrés Celsius sur le plateau central et entre 24 et 26 degrés Celsius sur les régions côtières.",
-    "Des développements nuageux temporaires sont attendus dans l'après-midi au sud, sud-est et sur le plateau central avec des averses localisées.",
-    "Mi-couvert ailleurs.",
-    "La température maximale sera supérieure à la moyenne et sera entre 28 et 30 degrés Celsius sur le plateau central et entre 32 et 35 degrés Celsius sur les régions côtières.",
-    "Le vent sera variable durant la nuit et soufflera du secteur nord à environ 15 km/h demain au cours de la journée.",
-    "Mer agitée au-delà des récifs avec des vagues de l'ordre de 2 mètres."
+    "Beau temps ce matin.",
+    "Des développements nuageux temporaires sont attendues dans l'après-midi au sud et au sud-est avec la possibilité d'averses localisées.",
+    "Ailleurs le temps restera beau.",
+    "La température maximale sera entre 28 et 30 degrés Celsius sur le plateau central et entre 32 et 35 degrés Celsius sur les régions côtières.",
+    "Essentiellement beau durant la nuit.",
+    "La température minimale sera entre 21 et 23 degrés Celsius sur le plateau central et entre 25 et 27 degrés Celsius sur les régions côtières.",
+    "Vent léger et variable tôt ce matin et durant la nuit, soufflant du secteur nord à environ 15 km/h pendant la journée.",
+    "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 1 mètre 50."
   ],
-  "vent": null,
+  "vent": {
+    "texte": "Vent léger et variable tôt ce matin et durant la nuit, soufflant du secteur nord à environ 15 km/h pendant la journée.",
+    "direction": null,
+    "deg": null,
+    "kmh": 15,
+    "noeuds": 8,
+    "rafales_kmh": null,
+    "rafales_noeuds": null
+  },
   "mer": [
-    "Mer agitée au-delà des récifs avec des vagues de l'ordre de 2 mètres."
+    "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 1 mètre 50."
   ],
-  "info": "",
+  "info": "Le solstice d'été se produira à 00h50 ce mardi 22 décembre, marquant la période d'ensoleillement la plus longue de l'année.",
   "marees": {
     "hautes": [
       {
-        "time": "23h16",
+        "time": "10h17",
         "demain": false
       },
       {
-        "time": "10h17",
+        "time": "00h03",
         "demain": true
       }
     ],
@@ -54,15 +63,15 @@
   },
   "soleil": {
     "lever": "05h27",
-    "coucher": "18h47"
+    "coucher": "18h48"
   },
-  "pression_hpa": 1011,
+  "pression_hpa": 1012,
   "a_jour": true,
   "en": {
     "emis": {
-      "heure": "16h30",
-      "date": "Sunday 20 December 2026",
-      "texte": "Weather news for Mauritius issued at 16h30 on Sunday 20 December 2026."
+      "heure": "04h30",
+      "date": "Monday 21 December 2026",
+      "texte": "Weather news for Mauritius issued at 04h30 on Monday 21 December 2026."
     },
     "bandeaux": [],
     "alertes": [],
@@ -71,27 +80,28 @@
       "label": "Showers"
     },
     "situation": [
-      "A light and warm airstream is flowing over our region."
+      "A light, moist and warm airstream is flowing over our region."
     ],
     "previsions": [
-      "Partly cloudy becoming cloudy at times tonight and tomorrow morning with occasional showers mainly over the highgrounds.",
-      "The minimum temperature will be between 20 and 22 degrees Celsius over the central plateau and between 24 and 26 degrees Celsius over the coastal regions.",
-      "Temporary cloud developments are expected in the afternoon to the South, Southeast and over the central plateau with localised showers.",
-      "Partly cloudy elsewhere.",
-      "The maximum temperature will be above the mean and will be between 28 and 30 degrees Celsius over the central plateau and between 32 and 35 degrees Celsius over the coastal regions.",
-      "The wind will be variable during the night and will blow from the Northern sector at about 15 km/h tomorrow during the day.",
-      "Sea moderate beyond the reefs waves of the order of 2 metres."
+      "Fair weather this morning.",
+      "Temporary cloud developments are expected in the afternoon to the South and Southeast with the possibility of localised showers.",
+      "Elsewhere the weather will remain fair.",
+      "The maximum temperature will be between 28 and 30 degrees Celsius over the central plateau and between 32 and 35 degrees Celsius over the coastal regions.",
+      "Mainly fair during the night.",
+      "The minimum temperature will be between 21 and 23 degrees Celsius over the central plateau and between 25 and 27 degrees Celsius over the coastal regions.",
+      "Wind light and variable early this morning and during the night, blowing from the Northern sector at about 15 km/h during the day.",
+      "Sea moderate beyond the reefs with Southwesterly swells of the order of 1 metre 50."
     ],
     "vent": {
-      "texte": "",
+      "texte": "Wind light and variable early this morning and during the night, blowing from the Northern sector at about 15 km/h during the day.",
       "direction": null,
-      "kmh": null,
-      "noeuds": null
+      "kmh": 15,
+      "noeuds": 8
     },
     "mer": [
-      "Sea moderate beyond the reefs waves of the order of 2 metres."
+      "Sea moderate beyond the reefs with Southwesterly swells of the order of 1 metre 50."
     ],
-    "info": "",
+    "info": "The summer solstice will occur at 00h50 this Tuesday 22 December, marking the longest period of daylight of the year.",
     "a_jour": true
   }
 }

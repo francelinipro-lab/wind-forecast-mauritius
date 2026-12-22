@@ -1,69 +1,63 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-22T05:07+04:00",
+  "recupere_le": "2026-12-22T17:00+04:00",
   "emis": {
-    "heure": "04h30",
+    "heure": "16h30",
     "date": "mardi 22 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 04h30 mardi 22 décembre 2026."
+    "texte": "Communiqué de la météo pour Maurice émis à 16h30 mardi 22 décembre 2026."
   },
-  "bandeaux": [],
+  "bandeaux": [
+    "Radar images temporarily unavailable | Termination Bulletin for Heavy Rain Warning for Rodrigues issued at 16h00 on Tuesday 22 December 2026. | Warm and sultry conditions expected over Mauritius"
+  ],
   "alertes": [
     {
-      "niveau": "jaune",
-      "icone": "⛈️",
-      "titre": "Risque d'orages",
-      "texte": "Ces averses pourraient être temporairement d'intensité modérée avec risque d'orages isolés."
+      "niveau": "rouge",
+      "icone": "🌧️",
+      "titre": "Avis de fortes pluies",
+      "texte": "Radar images temporarily unavailable | Termination Bulletin for Heavy Rain Warning for Rodrigues issued at 16h00 on Tuesday 22 December 2026. | Warm and sultry conditions expected over Mauritius"
     }
   ],
   "ciel": {
-    "emoji": "⛈️",
-    "label": "Orageux"
+    "emoji": "🌦️",
+    "label": "Averses"
   },
   "situation": [
     "Un courant d'air léger, humide et chaud circule sur notre région."
   ],
   "previsions": [
-    "Beau temps ce matin sauf pour des ondées occasionnelles au nord et sur les hauteurs.",
-    "Des développements nuageux sont attendus dans l'après-midi au sud, sud-est et sur une partie du plateau central avec des averses localisées.",
-    "Ces averses pourraient être temporairement d'intensité modérée avec risque d'orages isolés.",
-    "La température maximale sera supérieure à la normale d'environ 4 degrés Celsius et sera entre 28 et 31 degrés Celsius sur le plateau central et entre 33 et 36 degrés Celsius sur les régions côtières.",
-    "Mi-couvert en général cette nuit.",
+    "Mi-couvert durant la nuit avec quelques averses sur les hauteurs.",
     "La température minimale sera entre 21 et 23 degrés Celsius sur le plateau central et entre 25 et 27 degrés Celsius sur les régions côtières.",
-    "Vent variable tôt ce matin, soufflant du secteur nord à environ 15 km/h au cours de la journée.",
+    "Essentiellement beau demain matin.",
+    "Des développements nuageux sont attendus dans l'après-midi au sud, sud-est et sur une partie du plateau central avec quelques averses localisées.",
+    "Beau temps ailleurs.",
+    "La température maximale sera supérieure à la normale d'environ 4 degrés Celsius et sera entre 28 et 31 degrés Celsius sur le plateau central et entre 33 et 36 degrés Celsius sur les régions côtières.",
+    "Le vent soufflera du secteur nord à environ 15 km/h.",
     "Mer agitée au-delà des récifs avec des houles du sud-ouest de 1 mètre 50."
   ],
-  "vent": {
-    "texte": "Vent variable tôt ce matin, soufflant du secteur nord à environ 15 km/h au cours de la journée.",
-    "direction": null,
-    "deg": null,
-    "kmh": 15,
-    "noeuds": 8,
-    "rafales_kmh": null,
-    "rafales_noeuds": null
-  },
+  "vent": null,
   "mer": [
     "Mer agitée au-delà des récifs avec des houles du sud-ouest de 1 mètre 50."
   ],
-  "info": "Le solstice d'été se produira à 00h50 ce matin, marquant la période d'ensoleillement la plus longue de l'année.",
+  "info": "",
   "marees": {
     "hautes": [
       {
-        "time": "11h06",
+        "time": "00h48",
         "demain": false
       },
       {
-        "time": "00h48",
-        "demain": true
+        "time": "11h55",
+        "demain": false
       }
     ],
     "basses": [
       {
-        "time": "05h33",
+        "time": "18h00",
         "demain": false
       },
       {
-        "time": "18h00",
-        "demain": false
+        "time": "06h23",
+        "demain": true
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
@@ -76,38 +70,40 @@
   "a_jour": true,
   "en": {
     "emis": {
-      "heure": "04h30",
+      "heure": "16h30",
       "date": "Tuesday 22 December 2026",
-      "texte": "Weather news for Mauritius issued at 04h30 on Tuesday 22 December 2026."
+      "texte": "Weather news for Mauritius issued at 16h30 on Tuesday 22 December 2026."
     },
-    "bandeaux": [],
+    "bandeaux": [
+      "Radar images temporarily unavailable | Termination Bulletin for Heavy Rain Warning for Rodrigues issued at 16h00 on Tuesday 22 December 2026. | Warm and sultry conditions expected over Mauritius"
+    ],
     "alertes": [
       {
-        "niveau": "jaune",
-        "icone": "⛈️",
-        "titre": "Thunderstorm risk",
-        "texte": "The showers may be temporarily of moderate intensity with risk of isolated thunderstorms."
+        "niveau": "rouge",
+        "icone": "🌧️",
+        "titre": "Heavy rain warning",
+        "texte": "Radar images temporarily unavailable | Termination Bulletin for Heavy Rain Warning for Rodrigues issued at 16h00 on Tuesday 22 December 2026. | Warm and sultry conditions expected over Mauritius"
       }
     ],
     "ciel": {
-      "emoji": "⛈️",
-      "label": "Stormy"
+      "emoji": "🌦️",
+      "label": "Showers"
     },
     "situation": [
       "A light, moist and warm airstream is flowing over our region."
     ],
     "previsions": [
-      "Fair weather this morning except for occasional showers to the North and over the highgrounds.",
-      "Cloud developments are expected in the afternoon to the South, Southeast and over part of the central plateau with localised showers.",
-      "The showers may be temporarily of moderate intensity with risk of isolated thunderstorms.",
-      "The maximum temperature will be around 4 degrees Celsius above normal and will be between 28 and 31 degrees Celsius over the central plateau and between 33 and 36 degrees Celsius over the coastal regions.",
-      "Partly cloudy in general tonight.",
+      "Partly cloudy tonight with few showers over the highgrounds.",
       "The minimum temperature will be between 21 and 23 degrees Celsius over the central plateau and between 25 and 27 degrees Celsius over the coastal regions.",
-      "Wind variable early this morning, blowing from the Northern sector at about 15 km/h during the day.",
+      "Mainly fair tomorrow morning.",
+      "Cloud developments are expected in the afternoon to the South, Southeast and over part of the central plateau with few localised showers.",
+      "Fair weather elsewhere.",
+      "The maximum temperature will be around 4 degrees Celsius above normal and will be between 28 and 31 degrees Celsius over the central plateau and between 33 and 36 degrees Celsius over the coastal regions.",
+      "Wind will blow from the Northern sector at about 15 km/h.",
       "Sea moderate beyond the reefs with Southwesterly swells of 1 metre 50."
     ],
     "vent": {
-      "texte": "Wind variable early this morning, blowing from the Northern sector at about 15 km/h during the day.",
+      "texte": "Wind will blow from the Northern sector at about 15 km/h.",
       "direction": null,
       "kmh": 15,
       "noeuds": 8
@@ -115,7 +111,7 @@
     "mer": [
       "Sea moderate beyond the reefs with Southwesterly swells of 1 metre 50."
     ],
-    "info": "The summer solstice will occur at 00h50 this morning, marking the longest period of daylight of the year.",
+    "info": "",
     "a_jour": true
   }
 }

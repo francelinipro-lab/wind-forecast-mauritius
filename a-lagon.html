@@ -104,8 +104,8 @@ const segSpots = () => `<div class="seg">${DATA.map(x => `<button data-spot="${x
 function tideBox(spot) {
   const t = upcomingTides(spot, MMS);
   if (!t.list.length) return `<p class="muted">${T('Marée indisponible', 'Tide unavailable')}</p>`;
-  return `<div class="tide">${t.list.map(x => `<div><span>${x.type === 'high' ? T('▲ Haute', '▲ High') : T('▼ Basse', '▼ Low')}</span><b>${fmtTime(x.time)}</b><small class="muted">${x.time.slice(0,10) !== nowMU().slice(0,10) ? T('demain', 'tomorrow') : T("aujourd'hui", 'today')}</small></div>`).join('')}</div>
-    <p class="muted" style="margin-top:8px">${t.label}</p>`;
+  return `<div class="tide">${t.list.map(x => `<div><span>${x.type === 'high' ? T('▲ Haute', '▲ High') : T('▼ Basse', '▼ Low')}</span><b>${fmtTime(x.time)}</b><small class="muted">${x.time.slice(0,10) !== nowMU().slice(0,10) ? T('demain', 'tomorrow') : T("aujourd'hui", 'today')} · <b style="display:inline;font-size:inherit;color:var(--ink)">coef. ${coefOf(x.time)}</b></small></div>`).join('')}</div>
+    <p class="muted" style="margin-top:8px">${t.label}. ${coefNote()}.</p>`;
 }
 
 function weekCards(days) {
@@ -207,7 +207,8 @@ function viewWeek() {
     <div class="card">
       <div class="label">${T('Marée', 'Tide')} · ${dateLong(d.date)} <span style="text-transform:none;font-weight:500">(${T('estimation, à 1 h près', 'estimate, within 1 h')})</span></div>
       ${tideCurveSVG(d, { h: 120, stroke: '#0ea5b7', fill: 'rgba(14,165,183,.15)' })}
-      <div class="tide">${d.tides.map(t => `<div><span>${t.type === 'high' ? T('▲ Haute', '▲ High') : T('▼ Basse', '▼ Low')}</span><b>${fmtTime(t.time)}</b><small class="muted">${t.h.toFixed(2)} m</small></div>`).join('')}</div>
+      <div class="tide">${d.tides.map(t => `<div><span>${t.type === 'high' ? T('▲ Haute', '▲ High') : T('▼ Basse', '▼ Low')}</span><b>${fmtTime(t.time)}</b><small class="muted">${t.h.toFixed(2)} m<b style="font-size:inherit;color:var(--ink)">coef. ${coefOf(t.time)}</b></small></div>`).join('')}</div>
+      <p class="muted" style="margin-top:8px">${coefNote()}.</p>
       <div class="label" style="margin-top:20px">${T('Soleil & météo', 'Sun & weather')}</div>
       <p>${wx(d.code)[1]} ${wx(d.code)[0]} · ${Math.round(d.tmin)}°–${Math.round(d.tmax)}°</p>
       <p class="muted" style="margin-top:4px">${T('Lever', 'Sunrise')} ${fmtTime(d.sunrise)} · ${T('Coucher', 'Sunset')} ${fmtTime(d.sunset)} · UV ${Math.round(d.uv)}</p>

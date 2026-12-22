@@ -183,7 +183,8 @@ function hoursBlock() {
 function tideBlock() {
   const t = upcomingTides(S(), MMS);
   return `<section><h2>${T('Prochaines marées', 'Next tides')} <small>${t.label}</small></h2><div class="card">
-    <div class="tides" style="margin-top:0">${t.list.map(x => `<div style="background:${x.type === 'high' ? '#e6f7fa' : '#fff1e8'}"><small>${x.type === 'high' ? T('▲ Marée haute', '▲ High tide') : T('▼ Marée basse', '▼ Low tide')}${x.time.slice(0, 10) !== nowMU().slice(0, 10) ? T(' · demain', ' · tomorrow') : ''}</small><b>${fmtTime(x.time)}</b></div>`).join('')}</div>
+    <div class="tides" style="margin-top:0">${t.list.map(x => `<div style="background:${x.type === 'high' ? '#e6f7fa' : '#fff1e8'}"><small>${x.type === 'high' ? T('▲ Marée haute', '▲ High tide') : T('▼ Marée basse', '▼ Low tide')}${x.time.slice(0, 10) !== nowMU().slice(0, 10) ? T(' · demain', ' · tomorrow') : ''}</small><b>${fmtTime(x.time)}</b><span style="font-size:14px;font-weight:600">coef. ${coefOf(x.time)}</span></div>`).join('')}</div>
+    <p class="muted" style="margin:12px 4px 0">${coefNote()}.</p>
   </div></section>`;
 }
 

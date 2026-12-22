@@ -458,6 +458,31 @@ function mmsLocal(mms) {
   if (!mms) return null;
   return EN && mms.en ? { ...mms, ...mms.en, marees: mms.marees, soleil: mms.soleil, recupere_le: mms.recupere_le } : mms;
 }
+/* ---------- Coefficient de marée ----------
+   Même échelle que les annuaires français (20 à 120, référence Brest) : amplitude de la
+   marée semi-diurne à Brest, à l'instant donné, rapportée à 3,05 m. */
+const TIDE_WAVES = [ // [amplitude cm, retard °, τ, s, h, p, ps, N : 1 = correction M2, 2 = K2, 0 = aucune, +180]
+  [205.1, 109, 2, 0, 0, 0, 0, 1, 0], [75.0, 149, 2, 2, -2, 0, 0, 0, 0], [41.6, 90, 2, -1, 0, 1, 0, 1, 0],
+  [21.4, 146, 2, 2, 0, 0, 0, 2, 0], [5.5, 71, 2, -2, 0, 2, 0, 1, 0], [7.9, 93, 2, -1, 2, -1, 0, 1, 0],
+  [6.5, 86, 2, -2, 2, 0, 0, 1, 0], [6.8, 105, 2, 1, 0, -1, 0, 1, 180], [4.3, 140, 2, 2, -3, 0, 1, 0, 0],
+];
+function tideCoef(ms) {
+  const d = (ms - Date.UTC(2000, 0, 1, 12)) / 864e5, c = d / 36525, R = Math.PI / 180;
+  const s = 218.3165 + 481267.8812 * c, h = 280.4665 + 36000.7698 * c, p = 83.3532 + 4069.0137 * c;
+  const N = (125.0445 - 1934.1363 * c) * R, ps = 282.9373 + 1.7195 * c;
+  const tau = 360 * (d % 1) + h - s; // 360*(d%1) = angle horaire du soleil moyen (d part de midi)
+  let x = 0, y = 0;
+  for (const [a, g, t, ks, kh, kp, kps, n, plus] of TIDE_WAVES) {
+    const f = n === 1 ? 1 - 0.037 * Math.cos(N) : n === 2 ? 1.024 + 0.286 * Math.cos(N) : 1;
+    const u = n === 1 ? -2.1 * Math.sin(N) : n === 2 ? -17.7 * Math.sin(N) : 0;
+    const v = (t * tau + ks * s + kh * h + kp * p + kps * ps + u + plus - g) * R;
+    x += a * f * Math.cos(v); y += a * f * Math.sin(v);
+  }
+  return Math.round(Math.max(20, Math.min(120, Math.hypot(x, y) / 305 * 100)));
+}
+const coefOf = time => tideCoef(Date.parse(time.slice(0, 16) + ':00+04:00')); // heure de Maurice
+const coefNote = () => T('Coef. calculé, échelle de Brest : 20 = petite marée, 120 = très grande marée', 'Coef. = calculated tidal coefficient (Brest scale): 20 = small tide, 120 = very large tide');
+
 /* Marées officielles à venir, datées. Dans chaque liste les heures se suivent : une heure
    plus petite que la précédente (ou que l'heure du bulletin) est donc le lendemain. */
 function officialNextTides(mms) {

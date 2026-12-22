@@ -90,7 +90,7 @@
 
 <script src="data.js"></script>
 <script>
-let MMS, DATA, CYC, selSpot = 'anse', selDay = 0, tab = 'today';
+let MMS, DATA, CYC, selSpot = 'anse', selDay = 1 /* demain : le détail du jour est dans Aujourd'hui */, tab = 'today';
 const TABS = [['today', T("Aujourd'hui", 'Today')], ['spots', T('Spots en direct', 'Live spots')], ['week', T('7 jours', '7 days')], ['sea', T('Marée & cyclones', 'Tides & cyclones')]];
 
 document.getElementById('mu-label').textContent = T('Maurice', 'Mauritius');
@@ -164,6 +164,10 @@ function viewToday() {
     <div class="card"><div class="row between"><div class="label">${T('Carte du vent en direct', 'Live wind map')}</div>${stampFetch(Date.now(), T('Données', 'Data'))}</div>
       ${mapSVG(DATA, { selected: selSpot, land: '#dcebd8', stroke: '#a9c9a3' })}
       <p class="muted" style="margin-top:8px">${T("La flèche montre où va le vent. ● vert = mesure en direct, sinon prévision. Cliquez sur un spot pour le voir.", 'The arrow shows where the wind is going. ● green = live reading, otherwise forecast. Click a spot to view it.')}</p></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <div class="row between"><div class="label">${T('Évolution du vent sur la journée (prévision)', 'Wind through the day (forecast)')} · ${s.name}</div>${stampFetch(s.fetchedAt)}</div>
+    ${dayWindTable(d)}
   </div>`;
 }
 
@@ -243,6 +247,7 @@ function render() {
   const app = document.getElementById('app');
   if (typeof DATA === 'undefined' || !DATA) return;
   app.innerHTML = (tab === 'today' ? mmsBanner(MMS, { facts: false }) : '') + { today: viewToday, spots: viewSpots, week: viewWeek, sea: viewSea }[tab]();
+  dayWindToNow();
   app.querySelectorAll('[data-spot]').forEach(el => el.onclick = () => { selSpot = el.dataset.spot; render(); });
   app.querySelectorAll('[data-day]').forEach(el => el.onclick = () => { selDay = +el.dataset.day; render(); });
   app.querySelectorAll('.pin').forEach(el => el.onclick = () => { selSpot = el.dataset.id; tab = 'today'; syncNav(); render(); });

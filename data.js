@@ -458,6 +458,47 @@ function mmsLocal(mms) {
   if (!mms) return null;
   return EN && mms.en ? { ...mms, ...mms.en, marees: mms.marees, soleil: mms.soleil, recupere_le: mms.recupere_le } : mms;
 }
+/* ---------- Évolution du vent sur la journée ----------
+   Tableau : une colonne par heure, vent coloré selon les conditions. */
+function dayWindTable(day) {
+  const now = nowMU().slice(0, 13);
+  const hrs = day.hours.filter(h => +h.time.slice(11, 13) >= 6 && +h.time.slice(11, 13) <= 19);
+  const cls = h => h.time.slice(0, 13) === now ? 'now' : h.time.slice(0, 13) < now ? 'past' : '';
+  const row = (label, cell) => `<tr><th>${label}</th>${hrs.map(h => `<td class="${cls(h)}">${cell(h)}</td>`).join('')}</tr>`;
+  const legend = [[5, '< 11'], [12, '11–14'], [17, '15–19'], [22, '20–25'], [28, '26–31'], [35, '32 +']]
+    .map(([kn, txt]) => `<span><i style="background:${rate(kn).color}88"></i>${txt} ${rate(kn).label}</span>`).join('');
+  return `
+  <style>
+    .dw-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+    .dw{border-collapse:separate;border-spacing:3px 4px;width:100%;font-size:14px;text-align:center}
+    .dw th,.dw td{border:0;padding:0;text-transform:none;letter-spacing:0}
+    .dw th{position:sticky;left:0;z-index:1;background:#fff;text-align:left;font-size:12px;font-weight:600;color:var(--muted);padding-right:8px;white-space:nowrap}
+    .dw td{min-width:42px;text-align:center}
+    .dw .past{opacity:.45}
+    .dw .hr{display:block;font-size:12px;font-weight:600;color:var(--muted);padding:3px 0;border-radius:8px}
+    .dw .now .hr{background:var(--ink);color:#fff}
+    .dw .wd{display:block;font-size:17px;font-weight:800;color:#0f2a36;padding:9px 0;border-radius:9px}
+    .dw .gs{display:block;font-weight:600;padding:3px 0}
+    .dw .dr{display:block;font-size:11px;font-weight:600;color:var(--muted);line-height:1.5}
+    .dw-leg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;font-size:12px;color:var(--muted)}
+    .dw-leg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  </style>
+  <div class="dw-scroll"><table class="dw">
+    ${row(T('Heure', 'Time'), h => `<span class="hr">${+h.time.slice(11, 13)}h</span>`)}
+    ${row(`${T('Vent', 'Wind')} (${KN})`, h => `<span class="wd" style="background:${rate(h.kn).color}88">${Math.round(h.kn)}</span>`)}
+    ${row(`${T('Rafales', 'Gusts')} (${KN})`, h => `<span class="gs">${Math.round(h.gust)}</span>`)}
+    ${row(T('Direction', 'Direction'), h => `<span class="dr">${arrowSVG(h.dir, 17)}<br>${dirLabel(h.dir)}</span>`)}
+  </table></div>
+  <div class="dw-leg">${legend}</div>`;
+}
+/* Sur petit écran, place l'heure actuelle à gauche du tableau */
+function dayWindToNow() {
+  document.querySelectorAll('.dw-scroll').forEach(b => {
+    const c = b.querySelector('td.now'), th = b.querySelector('th');
+    if (c) b.scrollLeft = c.offsetLeft - th.offsetWidth - 50;
+  });
+}
+
 /* ---------- Coefficient de marée ----------
    Même échelle que les annuaires français (20 à 120, référence Brest) : amplitude de la
    marée semi-diurne à Brest, à l'instant donné, rapportée à 3,05 m. */

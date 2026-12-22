@@ -44,12 +44,6 @@
   h2{font-size:17px;font-weight:700;margin:0 4px 12px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
   h2 small{font-size:12px;color:var(--muted);font-weight:500}
   .card{background:var(--card);border-radius:24px;padding:16px;box-shadow:0 8px 24px -16px rgba(29,27,46,.25)}
-  .hours{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
-  .hours::-webkit-scrollbar{display:none}
-  .h{flex-shrink:0;width:58px;text-align:center;padding:12px 0;border-radius:18px;background:var(--bg)}
-  .h.now{background:var(--ink);color:#fff}
-  .h .t{font-size:12px;opacity:.7}.h .v{font-size:20px;font-weight:800;margin:4px 0}.h .g{font-size:11px;opacity:.6}
-  .h .b{height:4px;border-radius:2px;margin:8px 12px 0}
   .tides{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
   .tides div{border-radius:18px;padding:12px 14px}
   .tides small{font-size:12px;font-weight:600;opacity:.75}
@@ -169,15 +163,9 @@ function heroBlock() {
 }
 
 function hoursBlock() {
-  const s = S(), d = s.days[0], now = nowMU();
-  const hrs = d.hours.filter(h => +h.time.slice(11, 13) >= 6 && +h.time.slice(11, 13) <= 19);
-  return `<section><h2>${T("Aujourd'hui, heure par heure", 'Today, hour by hour')} <small>${T('vent, et rafales en petit', 'wind, gusts below')} (${KN})</small></h2>
-    <div class="card"><div class="hours">${hrs.map(h => `
-      <div class="h ${h.time.startsWith(now) ? 'now' : ''}">
-        <div class="t">${h.time.slice(11, 13)}h</div>
-        <div style="color:${h.time.startsWith(now) ? '#fff' : windColor(h.kn)}">${arrowSVG(h.dir, 16)}</div>
-        <div class="v">${Math.round(h.kn)}</div><div class="g">${Math.round(h.gust)}</div>
-        <div class="b" style="background:${windColor(h.kn)}"></div></div>`).join('')}</div></div></section>`;
+  const s = S();
+  return `<section><h2>${T('Vent de la journée (prévision)', 'Wind today (forecast)')} ${stampFetch(s.fetchedAt)}</h2>
+    <div class="card">${dayWindTable(s.days[0])}</div></section>`;
 }
 
 function tideBlock() {
@@ -218,6 +206,7 @@ function home() {
       ${heroBlock()}
     </div>
     <div>
+      ${hoursBlock()}
       ${tideBlock()}
     </div></div>`;
 }
@@ -228,7 +217,7 @@ function week() {
     <section><h2>${T('7 jours', '7 days')} · ${s.name} ${stampFetch(s.fetchedAt)}</h2>
     <div class="card">${weekRows(s.days)}</div>
     <p class="muted" style="margin:10px 4px 0">${T('Prévisions indicatives : de moins en moins sûres après 2 à 3 jours.', 'Indicative forecast: less and less certain beyond 2 to 3 days.')}</p></section></div>
-    <div>${hoursBlock()}<section><h2>${T('Comparer les spots', 'Compare spots')} <small>${T('moyenne 8h–17h', 'average 8am–5pm')}</small></h2><div class="card">
+    <div><section><h2>${T('Comparer les spots', 'Compare spots')} <small>${T('moyenne 8h–17h', 'average 8am–5pm')}</small></h2><div class="card">
       ${DATA.map(x => `<div class="wk"><div class="d" style="width:110px">${x.name}</div>
         ${x.days.slice(0, 7).map(d => `<div style="flex:1;text-align:center"><div class="muted" style="font-size:10px">${dayName(d.date).slice(0, 2)}</div>
           <div style="margin:3px auto;width:28px;height:28px;border-radius:8px;background:${windColor(d.knAvg)};color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center">${Math.round(d.knAvg)}</div></div>`).join('')}</div>`).join('')}
@@ -260,6 +249,7 @@ function render(keep) {
   document.querySelectorAll('[data-spot]').forEach(b => b.onclick = () => { spot = b.dataset.spot; render(); });
   document.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { view = b.dataset.v; sync(); render(); });
   document.querySelectorAll('.pin').forEach(p => p.onclick = () => { spot = p.dataset.id; view = 'home'; sync(); render(); });
+  dayWindToNow();
   window.scrollTo(0, keep ? y : 0);
 }
 function sync() { document.querySelectorAll('.tabbar button').forEach(b => b.classList.toggle('on', b.dataset.v === view)); }

@@ -1,118 +1,99 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-23T05:00+04:00",
+  "recupere_le": "2026-12-24T05:13+04:00",
   "emis": {
     "heure": "04h30",
-    "date": "mercredi 23 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 04h30 mercredi 23 décembre 2026."
+    "date": "jeudi 24 décembre 2026",
+    "texte": "Communiqué de la météo pour Maurice émis à 04h30 jeudi 24 décembre 2026."
   },
   "bandeaux": [],
-  "alertes": [
-    {
-      "niveau": "jaune",
-      "icone": "⛈️",
-      "titre": "Risque d'orages",
-      "texte": "Ces averses pourraient être temporairement modérées, avec risque d'orages isolés."
-    }
-  ],
+  "alertes": [],
   "ciel": {
-    "emoji": "⛈️",
-    "label": "Orageux"
+    "emoji": "⛅",
+    "label": "Mi-couvert"
   },
   "situation": [
-    "Un courant d'air léger, humide et chaud circule sur notre région."
+    "Un courant d'air léger à modéré, humide et chaud circule sur notre région."
   ],
   "previsions": [
-    "Essentiellement beau ce matin.",
-    "Des développements nuageux sont attendus cet après-midi au sud, sud-est et sur une partie du plateau central avec des averses localisées.",
-    "Ces averses pourraient être temporairement modérées, avec risque d'orages isolés.",
-    "Mi-couvert ailleurs.",
-    "La température maximale sera supérieure à la normale d'environ 4 degrés Celsius et sera entre 28 et 31 degrés Celsius sur le plateau central et entre 33 et 36 degrés Celsius sur les régions côtières.",
-    "Mi-couvert durant la nuit avec quelques averses sur les hauteurs.",
+    "Il fera beau ce matin.",
+    "Dans l'après-midi, il y aura des développements nuageux temporaires sur la partie extrême sud de l'île.",
+    "Ensoleillé ailleurs.",
+    "La température maximale sera supérieure à la normale d'environ 4 degrés Celsius et sera entre 29 et 32 degrés Celsius sur le plateau central et entre 34 et 37 degrés Celsius sur les régions côtières.",
+    "Mi-couvert en général durant la nuit.",
     "La température minimale sera entre 21 et 23 degrés Celsius sur le plateau central et entre 25 et 27 degrés Celsius sur les régions côtières.",
-    "Le vent soufflera du secteur nord à environ 15 km/h, se renforçant légèrement au cours de la journée.",
-    "Mer agitée au-delà des récifs avec des houles du sud-ouest de 1 mètre 50.",
-    "Conseil pratique: En cas d'orages, le public est conseillé de rester à l'abri, d'éviter les plaines et les sorties en mer et de ne pas s'abriter sous les arbres."
+    "Le vent soufflera du nord-est de 10 à 20 km/h.",
+    "Mer agitée au-delà des récifs avec des vagues de 1 mètre 50."
   ],
   "vent": null,
   "mer": [
-    "Mer agitée au-delà des récifs avec des houles du sud-ouest de 1 mètre 50."
+    "Mer agitée au-delà des récifs avec des vagues de 1 mètre 50."
   ],
   "info": "",
   "marees": {
     "hautes": [
       {
-        "time": "11h55",
+        "time": "12h43",
         "demain": false
       },
       {
-        "time": "01h32",
+        "time": "02h17",
         "demain": true
       }
     ],
     "basses": [
       {
-        "time": "06h23",
+        "time": "07h12",
         "demain": false
       },
       {
-        "time": "18h46",
+        "time": "19h34",
         "demain": false
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
   },
   "soleil": {
-    "lever": "05h28",
+    "lever": "05h29",
     "coucher": "18h49"
   },
-  "pression_hpa": 1012,
+  "pression_hpa": 1015,
   "a_jour": true,
   "en": {
     "emis": {
       "heure": "04h30",
-      "date": "Wednesday 23 December 2026",
-      "texte": "Weather news for Mauritius issued at 04h30 on Wednesday 23 December 2026."
+      "date": "Thursday 24 December 2026",
+      "texte": "Weather news for Mauritius issued at 04h30 on Thursday 24 December 2026."
     },
     "bandeaux": [],
-    "alertes": [
-      {
-        "niveau": "jaune",
-        "icone": "⛈️",
-        "titre": "Thunderstorm risk",
-        "texte": "These showers may be temporarily moderate with risk of isolated thunderstorms."
-      }
-    ],
+    "alertes": [],
     "ciel": {
-      "emoji": "⛈️",
-      "label": "Stormy"
+      "emoji": "⛅",
+      "label": "Partly cloudy"
     },
     "situation": [
-      "A light, moist and warm airstream is flowing over our region."
+      "A light to moderate, moist and warm airstream is flowing over our region."
     ],
     "previsions": [
-      "Mainly fair this morning.",
-      "Cloud developments are expected this afternoon to the South, Southeast and over part of the central plateau with few localised showers.",
-      "These showers may be temporarily moderate with risk of isolated thunderstorms.",
-      "Partly cloudy elsewhere.",
-      "The maximum temperature will be around 4 degrees Celsius above normal and will be between 28 and 31 degrees Celsius over the central plateau and between 33 and 36 degrees Celsius over the coastal regions.",
-      "Partly cloudy tonight with few showers over the highgrounds.",
+      "Fair weather this morning.",
+      "In the afternoon, there will be temporary cloud development over the extreme Southern part of the island.",
+      "Sunny elsewhere.",
+      "The maximum temperature will be around 4 degrees Celsius above normal and will be between 29 and 32 degrees Celsius over the central plateau and between 34 and 37 degrees Celsius over the coastal regions.",
+      "Partly cloudy in general tonight.",
       "The minimum temperature will be between 21 and 23 degrees Celsius over the central plateau and between 25 and 27 degrees Celsius over the coastal regions.",
-      "Wind will blow from the Northern sector at about 15 km/h, strengthening slightly during the day.",
-      "Sea moderate beyond the reefs with Southwesterly swells of 1 metre 50.",
-      "Practical advice: The public is advised to stay in safe places and avoid open areas, hikings, sea ventures and sheltering under trees in case of thunderstorms."
+      "Wind will blow from the Northeast 10 to 20 km/h.",
+      "Sea moderate beyond the reefs with waves of 1 metre 50."
     ],
     "vent": {
-      "texte": "Wind will blow from the Northern sector at about 15 km/h, strengthening slightly during the day.",
-      "direction": null,
-      "kmh": 15,
-      "noeuds": 8
+      "texte": "Wind will blow from the Northeast 10 to 20 km/h.",
+      "direction": "NE",
+      "kmh": 20,
+      "noeuds": 11
     },
     "mer": [
-      "Sea moderate beyond the reefs with Southwesterly swells of 1 metre 50."
+      "Sea moderate beyond the reefs with waves of 1 metre 50."
     ],
     "info": "",
     "a_jour": true
-  },
-  "erreur": "23/12 17h42 : <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  }
 }

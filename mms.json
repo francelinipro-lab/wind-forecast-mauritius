@@ -97,5 +97,6 @@
     ],
     "info": "",
     "a_jour": true
-  }
+  },
+  "erreur": "25/12 05h00 : <urlopen error [Errno 8] nodename nor servname provided, or not known>"
 }

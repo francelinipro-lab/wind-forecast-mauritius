@@ -1,10 +1,10 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-25T17:00+04:00",
+  "recupere_le": "2026-12-26T05:00+04:00",
   "emis": {
-    "heure": "16h30",
-    "date": "vendredi 25 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 16h30 vendredi 25 décembre 2026."
+    "heure": "04h30",
+    "date": "samedi 26 décembre 2026",
+    "texte": "Communiqué de la météo pour Maurice émis à 04h30 samedi 26 décembre 2026."
   },
   "bandeaux": [],
   "alertes": [],
@@ -13,43 +13,42 @@
     "label": "Averses"
   },
   "situation": [
-    "Un courant d'air léger à modérée, humide et chaud circule sur notre région.",
-    "Quelques nuages venant du nord-est influenceront le temps dès ce soir."
+    "Un courant d'air léger à modérée, humide et chaud circule sur notre région."
   ],
   "previsions": [
-    "Mi-couvert à parfois nuageux dès ce soir jusqu’à demain matin, avec quelques averses principalement sur la moitié est de l’île et sur le plateau central.",
-    "Dans l'après-midi, des développements nuageux temporaires sont attendus à l'ouest, au sud-ouest et une partie du plateau central avec quelques averses localisées.",
+    "Essentiellement beau ce matin.",
+    "Des développements nuageux temporaires sont attendus cet après-midi à l'ouest, au sud-ouest et une partie du plateau central avec quelques averses localisées.",
     "Ailleurs le temps sera beau.",
-    "Les températures seront supérieures à la normale d'environ 3 degrés Celsius.",
-    "La température minimale sera entre 22 et 24 degrés Celsius sur le plateau central et entre 26 et 28 degrés Celsius sur les régions côtières.",
-    "La température maximale sera entre 29 et 31 degrés Celsius sur le plateau central et entre 33 et 36 degrés Celsius sur les régions côtières.",
-    "Le vent soufflera de l'est-nord-est de 15 à 25 km/h.",
-    "Mer agitée au-delà des récifs avec des vagues de 1 mètre 50."
+    "La température maximale sera supérieur à la normale d'environ 3 degrés Celsius et sera entre 29 et 31 degrés Celsius sur le plateau central et entre 33 et 36 degrés Celsius sur les régions côtières.",
+    "Beau temps durant la nuit.",
+    "La température minimale sera entre 21 et 23 degrés Celsius sur le plateau central et entre 25 et 27 degrés Celsius sur les régions côtières.",
+    "Le vent soufflera du nord-est de 15 à 25 km/h.",
+    "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 2 mètres."
   ],
   "vent": null,
   "mer": [
-    "Mer agitée au-delà des récifs avec des vagues de 1 mètre 50."
+    "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 2 mètres."
   ],
   "info": "",
   "marees": {
     "hautes": [
       {
-        "time": "03h02",
+        "time": "14h18",
         "demain": false
       },
       {
-        "time": "14h18",
-        "demain": false
+        "time": "03h48",
+        "demain": true
       }
     ],
     "basses": [
       {
-        "time": "20h23",
+        "time": "08h54",
         "demain": false
       },
       {
-        "time": "08h54",
-        "demain": true
+        "time": "21h12",
+        "demain": false
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
@@ -58,13 +57,13 @@
     "lever": "05h30",
     "coucher": "18h50"
   },
-  "pression_hpa": 1014,
+  "pression_hpa": 1015,
   "a_jour": true,
   "en": {
     "emis": {
-      "heure": "16h30",
-      "date": "Friday 25 December 2026",
-      "texte": "Weather news for Mauritius issued at 16h30 on Friday 25 December 2026."
+      "heure": "04h30",
+      "date": "Saturday 26 December 2026",
+      "texte": "Weather news for Mauritius issued at 04h30 on Saturday 26 December 2026."
     },
     "bandeaux": [],
     "alertes": [],
@@ -73,27 +72,26 @@
       "label": "Showers"
     },
     "situation": [
-      "A light to moderate, moist and warm airstream is flowing over our region.",
-      "Few clouds coming from the North-East will influence the local weather as from this evening."
+      "A light to moderate, moist and warm airstream is flowing over our region."
     ],
     "previsions": [
-      "Partly cloudy to cloudy at times as from this evening upto tomorrow morning with few showers mainly over the Eastern half of the island and over the Central Plateau.",
-      "In the afternoon, temporary cloud developments are expected to the West, the Southwest and over part of the Central Plateau with few localised showers.",
+      "Mainly fair this morning.",
+      "Temporary cloud developments are expected in the afternoon to the West, the Southwest and over part of the Central Plateau with few localised showers.",
       "Fair weather elsewhere.",
-      "Temperatures will be above normal by around 3 degrees Celsius.",
-      "The minimum temperature will be between 22 and 24 degrees Celsius over the central plateau and between 26 and 28 degrees Celsius over the coastal regions.",
-      "The maximum temperature will be between 29 and 31 degrees Celsius over the central plateau and between 33 and 36 degrees Celsius over the coastal regions.",
-      "Wind will blow from the East-Northeast at 15 to 25 km/h.",
-      "Sea moderate beyond the reefs with waves of 1 metre 50."
+      "The minimum temperature will be above normal by around 3 degrees Celsius and will be between 29 and 31 degrees Celsius over the central plateau and between 33 and 36 degrees Celsius over the coastal regions.",
+      "Fair weather during the night.",
+      "The maximum temperature will be between 21 and 23 degrees Celsius over the central plateau and between 25 and 27 degrees Celsius over the coastal regions.",
+      "Wind will blow from the Northeast 15 to 25 km/h.",
+      "Sea moderate beyond the reefs with Southwesterly swells of the order of 2 metres."
     ],
     "vent": {
-      "texte": "Wind will blow from the East-Northeast at 15 to 25 km/h.",
-      "direction": "ENE",
+      "texte": "Wind will blow from the Northeast 15 to 25 km/h.",
+      "direction": "NE",
       "kmh": 25,
       "noeuds": 13
     },
     "mer": [
-      "Sea moderate beyond the reefs with waves of 1 metre 50."
+      "Sea moderate beyond the reefs with Southwesterly swells of the order of 2 metres."
     ],
     "info": "",
     "a_jour": true

@@ -1,90 +1,109 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2026-12-30T05:04+04:00",
+  "recupere_le": "2026-12-30T17:00+04:00",
   "emis": {
-    "heure": "04h30",
+    "heure": "16h30",
     "date": "mercredi 30 décembre 2026",
-    "texte": "Communiqué de la météo pour Maurice émis à 04h30 mercredi 30 décembre 2026."
+    "texte": "Communiqué de la météo pour Maurice émis à 16h30 mercredi 30 décembre 2026."
   },
   "bandeaux": [],
-  "alertes": [],
+  "alertes": [
+    {
+      "niveau": "orange",
+      "icone": "⛔",
+      "titre": "Sorties en mer déconseillées",
+      "texte": "Les sorties en haute mer sont déconseillées à partir de cette nuit."
+    }
+  ],
   "ciel": {
     "emoji": "🌦️",
     "label": "Averses"
   },
   "situation": [
-    "Des nuages associés à une faible ligne d'instabilité venant du secteur est influenceront le temps local cet après-midi."
+    "Des nuages venant de l'est influencent le temps local.",
+    "Un courant d'air chaud circule sur notre région. Les températures seront supérieures à la moyenne d'environ 2 degrés Celsius."
   ],
   "previsions": [
-    "Mi-couvert à parfois nuageux tôt ce matin avec quelques averses principalement sur la moitié est de l'île et sur le plateau central.",
-    "Mi-couvert par la suite.",
-    "Dans l'après-midi, il y aura des averses à l'est, au sud et sur le plateau central.",
+    "Périodes nuageuses cette nuit avec des averses principalement à l'est, au sud et sur les hauteurs.",
+    "Ces averses pourraient être localement modérées.",
+    "La température minimale sera entre 21 et 23 degrés Celsius sur le plateau central et entre 25 et 27 degrés Celsius sur les régions côtières.",
+    "Beau temps demain matin.",
+    "Des développements nuageux sont attendus dans l'après-midi à l'ouest avec quelques averses localisées.",
     "Mi-couvert ailleurs.",
-    "La température maximale sera supérieure à la moyenne d'environ 2 à 3 degrés Celsius et sera entre 28 et 30 degrés Celsius sur le plateau central et entre 32 et 35 degrés Celsius sur les régions côtières.",
-    "Il fera essentiellement beau durant la nuit.",
-    "La température minimale sera supérieure à la moyenne et sera entre 21 et 23 degrés Celsius sur le plateau central et entre 25 et 27 degrés Celsius sur les régions côtières.",
-    "Le vent soufflera de l'est-sud-est à environ 15 km/h, se renforçant légèrement dans l'après-midi.",
-    "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 2 mètres."
+    "La température maximale sera entre 28 et 30 degrés Celsius sur le plateau central et entre 32 et 35 degrés Celsius sur les régions côtières.",
+    "Le vent soufflera de l'est-sud-est de 10 à 20 km/h.",
+    "Mer agitée au-delà des récifs dans la soirée, devenant graduellement forte durant la nuit avec des houles du sud-ouest de l'ordre de 2 mètres 50.",
+    "Les sorties en haute mer sont déconseillées à partir de cette nuit."
   ],
   "vent": null,
   "mer": [
-    "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 2 mètres."
+    "Mer agitée au-delà des récifs dans la soirée, devenant graduellement forte durant la nuit avec des houles du sud-ouest de l'ordre de 2 mètres 50.",
+    "Les sorties en haute mer sont déconseillées à partir de cette nuit."
   ],
   "info": "",
   "marees": {
     "hautes": [
       {
-        "time": "06h16",
+        "time": "18h03",
         "demain": false
       },
       {
-        "time": "18h03",
-        "demain": false
+        "time": "07h20",
+        "demain": true
       }
     ],
     "basses": [
       {
-        "time": "13h01",
+        "time": "00h39",
         "demain": false
       },
       {
-        "time": "00h39",
-        "demain": true
+        "time": "14h24",
+        "demain": false
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
   },
   "soleil": {
-    "lever": "05h32",
+    "lever": "05h33",
     "coucher": "18h52"
   },
-  "pression_hpa": 1017,
+  "pression_hpa": 1015,
   "a_jour": true,
   "en": {
     "emis": {
-      "heure": "04h30",
+      "heure": "16h30",
       "date": "Wednesday 30 December 2026",
-      "texte": "Weather news for Mauritius issued at 04h30 on Wednesday 30 December 2026."
+      "texte": "Weather news for Mauritius issued at 16h30 on Wednesday 30 December 2026."
     },
     "bandeaux": [],
-    "alertes": [],
+    "alertes": [
+      {
+        "niveau": "orange",
+        "icone": "⛔",
+        "titre": "Sea ventures not advised",
+        "texte": "Ventures in the open sea are not advised as from tonight."
+      }
+    ],
     "ciel": {
       "emoji": "🌦️",
       "label": "Showers"
     },
     "situation": [
-      "Clouds associated to a weak instability line coming from the Eastern sector will influence the local weather this afternoon."
+      "Clouds coming from the East are influencing the local weather.",
+      "A warm airstream is flowing over our region. Temperatures will be above the mean by around 2 degrees Celsius."
     ],
     "previsions": [
-      "Partly cloudy to cloudy at times early this morning with few showers mainly over the eastern half of the island and over the Central plateau.",
-      "Partly cloudy afterwards.",
-      "In the afternoon, there will be showers to the East, to the South and over the Central plateau.",
+      "Cloudy periods tonight with showers mainly to the East, South and over the highgrounds.",
+      "These showers may be locally moderate.",
+      "The minimum temperature will be between 21 and 23 degrees Celsius over the central plateau and between 25 and 27 degrees Celsius over the coastal regions.",
+      "Fair weather tomorrow morning.",
+      "Cloud developments are expected in the afternoon to the West with a few localised showers.",
       "Partly cloudy elsewhere.",
-      "The maximum temperature will be above the normal by around 2 to 3 degrees Celsius and will be between 28 and 30 degrees Celsius over the central plateau and between 32 and 35 degrees Celsius over the coastal regions.",
-      "Mainly fair tonight.",
-      "The minimum temperature will be above the normal and will be between 21 and 23 degrees Celsius over the central plateau and between 25 and 27 degrees Celsius over the coastal regions.",
-      "The wind will blow from the East Southeast at about 15 km/h, strengthening slightly in the afternoon.",
-      "Sea moderate beyond the reefs with Southwesterly swells of the order of 2 metres."
+      "The maximum temperature will be between 28 and 30 degrees Celsius over the central plateau and between 32 and 35 degrees Celsius over the coastal regions.",
+      "The wind will blow from the East-Southeast at 10 to 20 km/h.",
+      "Sea moderate beyond the reefs in the evening, gradually becoming rough during the night with Southwesterly swells of the order of 2 metres 50.",
+      "Ventures in the open sea are not advised as from tonight."
     ],
     "vent": {
       "texte": "",
@@ -93,7 +112,8 @@
       "noeuds": null
     },
     "mer": [
-      "Sea moderate beyond the reefs with Southwesterly swells of the order of 2 metres."
+      "Sea moderate beyond the reefs in the evening, gradually becoming rough during the night with Southwesterly swells of the order of 2 metres 50.",
+      "Ventures in the open sea are not advised as from tonight."
     ],
     "info": "",
     "a_jour": true

@@ -1,54 +1,71 @@
 {
   "source": "https://metservice.intnet.mu/forecast-bulletin-french-mauritius.php",
-  "recupere_le": "2027-01-01T17:01+04:00",
+  "recupere_le": "2027-01-02T05:07+04:00",
   "emis": {
-    "heure": "16h30",
-    "date": "vendredi 01 janvier 2027",
-    "texte": "Communiqué de la météo pour Maurice émis à 16h30 vendredi 01 janvier 2027."
+    "heure": "04h30",
+    "date": "samedi 02 janvier 2027",
+    "texte": "Communiqué de la météo pour Maurice émis à 04h30 samedi 02 janvier 2027."
   },
   "bandeaux": [],
-  "alertes": [],
+  "alertes": [
+    {
+      "niveau": "jaune",
+      "icone": "⛈️",
+      "titre": "Risque d'orages",
+      "texte": "Dans l'après-midi il y aura des développements nuageux temporaires au sud, au sud-est et sur la plateau central avec des averses localisées modérées qui pourraient être accompagnées d'orages isolés."
+    }
+  ],
   "ciel": {
-    "emoji": "🌦️",
-    "label": "Averses"
+    "emoji": "⛈️",
+    "label": "Orageux"
   },
   "situation": [
-    "Un courant d'air chaud et humide circule sur notre région. Les températures seront supérieures à la moyenne d'environ 4 degrés Celsius."
+    "Un courant d'air chaud et humide circule sur notre région. Les températures seront supérieures à la moyenne d'environ 4 degrés Celsius.",
+    "Des nuages venant du secteur nord influenceront le temps local par moments."
   ],
   "previsions": [
-    "Mi-couvert en général dans la soirée, sauf pour des averses localisés surtout à l'ouest et au sud-ouest.",
-    "Par la suite, des nuages venant du nord-est occasionneront quelques averses principalement à l'est, au nord et sur les hauteurs.",
+    "Mi-couvert à parfois nuageux ce matin avec des averses occasionnelles au nord, à l'est et sur le plateau central.",
+    "Ces averses seront localement modérées.",
+    "Dans l'après-midi il y aura des développements nuageux temporaires au sud, au sud-est et sur la plateau central avec des averses localisées modérées qui pourraient être accompagnées d'orages isolés.",
+    "Essentiellement beau ailleurs.",
+    "La température maximale sera entre 29 et 32 degrés Celsius sur le plateau central et entre 34 et 37 degrés Celsius sur les régions côtières.",
+    "Mi-couvert à parfois nuageux durant la nuit avec des averses occasionnelles au nord, à l'est et sur le plateau central.",
     "La température minimale sera entre 22 et 24 degrés Celsius sur le plateau central et entre 26 et 28 degrés Celsius sur les régions côtières.",
-    "Dans l'après-midi, des développements nuageux temporaires sont attendus au sud, sud-ouest et sur une partie du plateau central avec des averses localisées.",
-    "Mi-couvert ailleurs.",
-    "La température maximale sera entre 29 et 31 degrés Celsius sur le plateau central et entre 34 et 37 degrés Celsius sur les régions côtières.",
-    "Le vent soufflera de nord-est d'environ 15 km/h.",
-    "Mer agitée au-delà des récifs avec des vagues de l'ordre de 2 mètres."
+    "Vent léger et variable tôt ce matin, soufflant du secteur nord de 15 à 25 km/h au cours de la journée.",
+    "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 1 mètre 50."
   ],
-  "vent": null,
+  "vent": {
+    "texte": "Vent léger et variable tôt ce matin, soufflant du secteur nord de 15 à 25 km/h au cours de la journée.",
+    "direction": null,
+    "deg": null,
+    "kmh": 25,
+    "noeuds": 13,
+    "rafales_kmh": null,
+    "rafales_noeuds": null
+  },
   "mer": [
-    "Mer agitée au-delà des récifs avec des vagues de l'ordre de 2 mètres."
+    "Mer agitée au-delà des récifs avec des houles du sud-ouest de l'ordre de 1 mètre 50."
   ],
   "info": "",
   "marees": {
     "hautes": [
       {
-        "time": "23h26",
+        "time": "09h45",
         "demain": false
       },
       {
-        "time": "09h45",
+        "time": "00h05",
         "demain": true
       }
     ],
     "basses": [
       {
-        "time": "03h49",
+        "time": "16h54",
         "demain": false
       },
       {
-        "time": "16h54",
-        "demain": false
+        "time": "05h36",
+        "demain": true
       }
     ],
     "lieu": "Port-Louis (référence Météo Maurice)"
@@ -57,41 +74,50 @@
     "lever": "05h33",
     "coucher": "18h53"
   },
-  "pression_hpa": 1012,
+  "pression_hpa": 1013,
   "a_jour": true,
   "en": {
     "emis": {
-      "heure": "16h30",
-      "date": "Friday 01 January 2027",
-      "texte": "Weather news for Mauritius issued at 16h30 on Friday 01 January 2027."
+      "heure": "04h30",
+      "date": "Saturday 02 January 2027",
+      "texte": "Weather news for Mauritius issued at 04h30 on Saturday 02 January 2027."
     },
     "bandeaux": [],
-    "alertes": [],
+    "alertes": [
+      {
+        "niveau": "jaune",
+        "icone": "⛈️",
+        "titre": "Thunderstorm risk",
+        "texte": "In the afternoon there will be temporary cloud developments to the South, Southeast and over the central plateau with localised moderate showers which may be accompanied by isolated thunderstorms."
+      }
+    ],
     "ciel": {
-      "emoji": "🌦️",
-      "label": "Showers"
+      "emoji": "⛈️",
+      "label": "Stormy"
     },
     "situation": [
-      "A warm and moist airstream is flowing over our region. Temperatures will be above the mean by around 4 degrees Celsius."
+      "A warm and moist airstream is flowing over our region. Temperatures will be above the mean by around 4 degrees Celsius.",
+      "Clouds coming from the Northern sector will influence the local weather at times."
     ],
     "previsions": [
-      "Partly cloudy in general in the evening, except for localised showers mainly to the West and over the Southwest.",
-      "Afterwards, clouds coming from the Northeast will cause few showers mainly to the East, the North and over the highgrounds.",
+      "Partly cloudy to cloudy at times this morning with occasional showers to the North, East and over the central plateau.",
+      "These showers will be locally moderate.",
+      "In the afternoon there will be temporary cloud developments to the South, Southeast and over the central plateau with localised moderate showers which may be accompanied by isolated thunderstorms.",
+      "Mainly fair elsewhere.",
+      "The maximum temperature will be between 29 and 32 degrees Celsius over the central plateau and between 34 and 37 degrees Celsius over the coastal regions.",
+      "Partly cloudy to cloudy at times during the night with occasional showers to the North, East and over the central plateau.",
       "The minimum temperature will be between 22 and 24 degrees Celsius over the central plateau and between 26 and 28 degrees Celsius over the coastal regions.",
-      "In the afternooon, cloud developments are expected to the West, Southwest and over part of the Central Plateau with localised showers.",
-      "Partly cloudy elsewhere.",
-      "The maximum temperature will be between 29 and 31 degrees Celsius over the central plateau and between 34 and 37 degrees Celsius over the coastal regions.",
-      "The wind will blow from the Northeast at about 15 km/h.",
-      "Sea moderate beyond the reefs with waves of the order of 2 metres."
+      "Wind light and variable early this morning, blowing from the Northern sector at 15 to 25 km/h during the day.",
+      "Sea moderate beyond the reefs with Southwesterly swells of the order of 1 metre 50."
     ],
     "vent": {
-      "texte": "",
+      "texte": "Wind light and variable early this morning, blowing from the Northern sector at 15 to 25 km/h during the day.",
       "direction": null,
-      "kmh": null,
-      "noeuds": null
+      "kmh": 25,
+      "noeuds": 13
     },
     "mer": [
-      "Sea moderate beyond the reefs with waves of the order of 2 metres."
+      "Sea moderate beyond the reefs with Southwesterly swells of the order of 1 metre 50."
     ],
     "info": "",
     "a_jour": true
